@@ -19,6 +19,7 @@ Week 2:
 A) Developed a Proposal with Carrie Martin.
 B) Developed a Requirements document with Carrie.
 C) Developed a Detailed Design and Architecture document with Carrie.
+D) Installed XAMPP to perform database work and Carri will perform front-end and business login work.
 
 2) Problems:
 None.
