@@ -1,8 +1,21 @@
-Welcome to my page ...
-a little about me ...
-my practicum project ...
+Welcome to my page.
+
+A little about me …
+
+I was born and raised here in Colorado. My recent work experience for the last 10 years has been with a small audio and web conferencing company where I worked first in customer service for a number of years before transitioning to the IT department. In addition to my IT duties there I also took on a Quality Assurance role testing all of our products and developing comprehensive test plans.
+
+For my practicum project I have teamed up with Ben Adams to develop an application that will aid in scheduling scorekeepers for adult recreational softball leagues.
 
 Week 1 - 
-1) Progress
-2) Problems
-3) Plans for next week
+1) Progress: This week I successfully installed Linux on my test machine and started familiarizing myself with the new OS.
+
+2) Problems : Originally, I'd intended to install Linux as a dual boot. I did some research and found a number of tutorials and videos discussing how to accomplish this with Windows 10. However, the machine I am using was running Windows Vista which turned out to be too old to allow for a dual booting option. In the end, I elected to erase the disk and proceed with the installation that way.
+
+3) Plans for next week: My plans for the next week are to develop my project concept and to continue my exploration of Linux.
+
+Week 2 - 
+1) Progress: This week I successfully installed Linux server on my test machine and was also able to set it to dual boot with Linux OS.
+
+2) Problems : I found the installation of Linux server very straightforward. The only question I had was how to take a screenshot of the completed installation. In the end, I installed PuTTY on my windows desktop and remotely accessed my server then took the screenshot from there. 
+
+3) Plans for next week: My plans for the next week are to continue fleshing out my project concept and to continue my exploration of Linux.
