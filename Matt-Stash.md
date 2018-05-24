@@ -34,3 +34,6 @@ My project for the practicum is **[Truckin' Delicious](https://github.com/MStash
 * Finalize wire frames
 * Finish design document
 * Start Development 
+
+***
+## [The Truckin' Delicious Repository](https://github.com/MStash/TruckinDelicious)
