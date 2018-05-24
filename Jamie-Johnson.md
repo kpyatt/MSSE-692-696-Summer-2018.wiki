@@ -1,8 +1,15 @@
-Welcome to my page ...
-a little about me ...
-my practicum project ...
+Hello!  My name is Jamie Johnson.  I am currently the Google bike recovery manager / data analyst at the Googleplex in Mountain View, CA.  I spend my days tracking down stray gbikes from all the other tech campuses, private residences, and creeks that the bikes end up at.  I also attempt to discern patterns and trends to make operations more efficient.  I was hired right after the Wall Street Journal published an article about Google not being able to keep track of their bikes.  Our department has come quite a long way in the past six or so months.
 
-Week 1 - 
-1) Progress
-2) Problems
-3) Plans for next week
+My practicum revolves around a data collection and monitoring service.  My husband and I build an aquaponics system in our back yard which uses IBC totes to store fish… which in turn fertilize a small garden.  It’s a closed system and everything that can go wrong seems to find a way to do so.  We set up a series of sensors to monitor various attributes of the system but haven’t yet set up a system to monitor these sensors.  My practicum project will be an automated monitoring service for sets of sensors (grouped into a station setup).  Data visualization and alerts will hopefully be included if I don’t run out of time.   
+### Week 1:
+1.	Progress: Read syllabus and posted introduction in Worldclass course shell.  
+2.	Problems: I wasn’t able to attend the group meeting.  
+3.	Plans for next week: Reach out to Dr Pyatt to figure out what I missed in the group meeting.  Make sure I am up to date with the requirements for the course.
+### Week 2:
+1.	Progress: Developed proposal for practicum.  Joined Slack group.  Discussed the formation of a channel in Slack for those of us not able to attend the normal weekly meeting.  Brushed off Linux server and brought back into service.
+2.	Problems: Had some networking difficulties getting Ubuntu Server on network via wireless connect.  I plan on having a wired connection for the long term.
+3.	Plans for next week:   Start working on the annotated bibliography.  Complete database architecture design and implementation.  Set up a meeting with those not able to make the traditional class meeting on Thursdays.  Make sure LAMP server is configured correctly and everything is ready to go for the rest of the course.
+### Week 3:
+1.	Progress: Set up initial meeting time (and hopefully a weekly meeting time) with group of peers not able to attend the traditional meeting time.  
+2.	Problems: 
+3.	Plans for next week:   
