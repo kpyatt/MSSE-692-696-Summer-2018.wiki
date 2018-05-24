@@ -27,7 +27,9 @@ My project for the practicum is **[Truckin' Delicious](https://github.com/MStash
 ***
 ## **Week 3**
 #### **_Progress_**
-* I've been busy wire framing out the application, and almost have all the pages complete (I have quite a few pages, so it is taking some time). I'm also doing quite a bit of research into the MEAN stack, additional tools I'll need for development, and some research into user interface and user experience principles. 
+* I've been busy wire framing out the application, and almost have all the pages complete (I have quite a few pages, so it is taking some time). 
+* I'm also doing quite a bit of research into the MEAN stack, additional tools I'll need for development, and some research into user interface and user experience principles. 
+* I'm attempting to pull together my annotated bibliography for this week.
 #### **_Problems_**
 * One thing I will need to eventually figure out is how to take payments. I'm assuming there is a service I will plug into the application for this, but I will need to research this part of the application out a bit more. 
 #### **_Plans for next week_**
