@@ -21,6 +21,7 @@ My project for the practicum is **[Truckin' Delicious](https://github.com/MStash
 * Completed the Linux assignments. I've used Linux in the past, and am a current Mac user, so I didn't have too much of an issue going through this. The commands are basically the same within OSX (since they are both Unix based, well I think OSX was actually based on BSD, but close enough :) )
 #### **_Problems_**
 * I ran into a slightly annoying but not project halting issue. Someone has my name! Or rather, _someone also_ has the Truckin' Delicious name. It's a food truck, and not an application, so I don't think there should be any issues moving forward with the name for the time being. 
+* I also missed the meeting this week. 3 PM MST is 5 PM where I live, meaning I am either still working or commuting home. We have an alternate group chat going on in Slack for the people that can't make the normal meeting, and we are in process of figuring out an alternate time to meet weekly. 
 #### **_Plans for next week_**
 * Continue wire framing out my application, plan for the development stages. 
 
