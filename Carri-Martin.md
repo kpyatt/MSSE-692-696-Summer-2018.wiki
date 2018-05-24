@@ -19,3 +19,11 @@ Week 2 -
 2) Problems : I found the installation of Linux server very straightforward. The only question I had was how to take a screenshot of the completed installation. In the end, I installed PuTTY on my windows desktop and remotely accessed my server then took the screenshot from there. 
 
 3) Plans for next week: My plans for the next week are to continue fleshing out my project concept and to continue my exploration of Linux.
+
+
+Week 3 - 
+1) Progress: This week I focused on our project. I have teamed up with Ben Adams to develop an application that will aid in scheduling scorekeepers for adult recreational softball leagues. Together, we have put together our project proposal along with our supporting documentation.
+
+2) Problems : I encountered a number of problems trying to figure out how to develop the foundation for our project code. It has been a while since I took the Enterprise Java classes which subsequently makes for a slow start trying to figure out how best to begin. 
+
+3) Plans for next week: My plans for the next week are to continue developing the project by adding database functionality and proper service structure so that we will have a working project to present to the class.
