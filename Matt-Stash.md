@@ -3,13 +3,13 @@ a little about me ...
 my practicum project ...
 
 **Week 1 **
-1) Progress
+_1) Progress_
 * I've decided on my project for the practicum, Truckin' Delicious. You can go to my repo linked above to read details in the design document, but at a high level this application will be for food trucks (and smaller stand-style businesses) to offer online ordering for their customers. There are other applications like this out there already for larger businesses (restaurants, chains, etc.), however after doing a little research they take a good amount of the profit away from the business for each transaction (Eat24, for example, takes a 12.5% commission per transaction). The goal for the application is for a place that these smaller businesses can advertise and offer online ordering to their customers, at a more reasonable rate.
 * The application will be initially built as a web application, responsive for mobile application as well. The goal if I continue this will be to build out a full mobile version of the application, either as a Progressive Web App or in React Native. 
 * I was initially planning on building this application using the MERN stack (MongoDB, Express, React, Node), as I wanted to work more with React. However, due to a recent job change I am planning on building this using the MEAN stack (swapping React for Angular). Most of my current experience is with Angular.js (Angular 1), and the company is working with Angular (Angular 2+), so I figure I can use this application to also sharpen my Angular knowledge. I still need to change my design document to reflect this change. 
-2) Problems
+_2) Problems_
 * No real problems this week. I'm happy I was able to settle on my project and stack quickly.
-3) Plans for next week
+_3) Plans for next week_
 * Completing the Linux assignments and starting to wireframe out my application.
 
 **Week 2**
@@ -26,6 +26,6 @@ my practicum project ...
 2) Problems
 * One thing I will need to eventually figure out is how to take payments. I'm assuming there is a service I will plug into the application for this, but I will need to research this part of the application out a bit more. 
 3) Plans for next week
-* *  Finalize wire frames
-* *  Finish design document
-* * Start Development 
+* Finalize wire frames
+* Finish design document
+* Start Development 
