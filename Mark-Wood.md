@@ -6,34 +6,34 @@ development of the application and utilize AWS for the security and configuratio
 
 # Week 1
 ## Progress
-*Created DeafLabs Architecture Design
-*Created AWS Cognito User Pool
-*Created S3 Bucket to host static application
-*Created Angular application to get a layout designed
-*Implemented Cognito authentication for users to login and register
-*Started work on Lambda
+* Created DeafLabs Architecture Design
+* Created AWS Cognito User Pool
+* Created S3 Bucket to host static application
+* Created Angular application to get a layout designed
+* Implemented Cognito authentication for users to login and register
+* Started work on Lambda
 ## Problems
-*Running Lambda to http URL (only supports https)
+* Running Lambda to http URL (only supports https)
 ## Plans for next week
-*Implement GetKoreanSigns Lambda or design a service to handle the call
+* Implement GetKoreanSigns Lambda or design a service to handle the call
 
 # Week 2
 ## Progress
-*Figured out the Lambda issues accessing an external URL using http
-*Created GetKoreanSigns Lambda
-*Created jest test using lambda-tester to locally test Lambda
-*Uploaded ZIP of AWS Lambda to AWS
+* Figured out the Lambda issues accessing an external URL using http
+* Created GetKoreanSigns Lambda
+* Created jest test using lambda-tester to locally test Lambda
+* Uploaded ZIP of AWS Lambda to AWS
 ## Problems
-*Developing Angular component for Korean signs
+* Developing Angular component for Korean signs
 ## Plans for next week
-*Get the Korean signs component developed
+* Get the Korean signs component developed
 
 # Week 3
 ## Progress
-*Korean signs component is developed and stubbed out
-*Finished testing of the GetKoreanSigns Lambda to pull image and video for the sign
+* Korean signs component is developed and stubbed out
+* Finished testing of the GetKoreanSigns Lambda to pull image and video for the sign
 ## Problems
-*Discovering how to invoke Lambda from S3
+* Discovering how to invoke Lambda from S3
 ## Plans for next week
-*Invoke Lambda from S3
+* Invoke Lambda from S3
 *Start work on Translator Lambda
