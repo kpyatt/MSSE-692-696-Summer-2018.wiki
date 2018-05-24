@@ -1,12 +1,14 @@
 # Welcome!
-I'm Matt Stash, 
+Hey everyone, I'm Matt Stash. I'm based out of Shelton, Connecticut, which is in the south-western area of the state (close to New Haven, the home of the best pizza on Earth. No, NYC pizza is not better. Neither is Chicago. _Trust me_. Also the birthplace of the Hamburger.). I'm a Software Engineer working mostly on front end development. I'm in the process of leaving my current job as a developer for an equity compensation management company in the area, and starting as a front end Software Engineer at the Subway World Headquarters in Milford, Connecticut in a few weeks. It's going to be a very interesting transition. I'm going from working on applications that dozens to hundreds of people use daily, to working on applications that get thousands of page hits a second. I'm excited to start thinking about developing not just to make it work, but to make it work while so many users are touching it daily.
+
+My project for the practicum is Truckin' Delicious. You can go to my repo linked above to read details in the design document, but at a high level this application will be for food trucks (and smaller stand-style businesses) to offer online ordering for their customers. There are other applications like this out there already for larger businesses (restaurants, chains, etc.), however after doing a little research they take a good amount of the profit away from the business for each transaction (Eat24, for example, takes a 12.5% commission per transaction). The goal for the application is for a place that these smaller businesses can advertise and offer online ordering to their customers, at a more reasonable rate. Along with this, I want to build an application that is intuitive to use for the customer, and gives them a pleasant experience through the searching and ordering process.
 
 ***
 ## **Week 1**
 #### **_Progress_**
-* I've decided on my project for the practicum, Truckin' Delicious. You can go to my repo linked above to read details in the design document, but at a high level this application will be for food trucks (and smaller stand-style businesses) to offer online ordering for their customers. There are other applications like this out there already for larger businesses (restaurants, chains, etc.), however after doing a little research they take a good amount of the profit away from the business for each transaction (Eat24, for example, takes a 12.5% commission per transaction). The goal for the application is for a place that these smaller businesses can advertise and offer online ordering to their customers, at a more reasonable rate.
-* The application will be initially built as a web application, responsive for mobile application as well. The goal if I continue this will be to build out a full mobile version of the application, either as a Progressive Web App or in React Native. 
+* I've decided on the stack for my project. The application will be initially built as a web application, responsive for mobile application as well. The goal if I continue this will be to build out a full mobile version of the application, either as a Progressive Web App or in React Native. 
 * I was initially planning on building this application using the MERN stack (MongoDB, Express, React, Node), as I wanted to work more with React. However, due to a recent job change I am planning on building this using the MEAN stack (swapping React for Angular). Most of my current experience is with Angular.js (Angular 1), and the company is working with Angular (Angular 2+), so I figure I can use this application to also sharpen my Angular knowledge. I still need to change my design document to reflect this change. 
+* Started on the Linux assignments.
 #### **_Problems_**
 * No real problems this week. I'm happy I was able to settle on my project and stack quickly.
 #### **_Plans for next week_**
@@ -16,8 +18,9 @@ I'm Matt Stash,
 ## **Week 2**
 #### **_Progress_**
 * I've started wire framing out my application. I created a simple mockup of a mobile version of what I am looking to build out, and am in the process of creating more basic wireframes for each page. I've also created a working site map with all the pages I believe I will need to build out, and have a basic idea (so far) of what I am going to need to do for building this out. 
+* Completed the Linux assignments. I've used Linux in the past, and am a current Mac user, so I didn't have too much of an issue going through this. The commands are basically the same within OSX (since they are both Unix based, well I think OSX was actually based on BSD, but close enough :) )
 #### **_Problems_**
-* I ran into a slightly annoying but not project halting issue. Someone has my name! Or rather, someone also has the Truckin' Delicious name. It's a food truck, and not an application, so I don't think there should be any issues moving forward with the name for the time being. 
+* I ran into a slightly annoying but not project halting issue. Someone has my name! Or rather, _someone also_ has the Truckin' Delicious name. It's a food truck, and not an application, so I don't think there should be any issues moving forward with the name for the time being. 
 #### **_Plans for next week_**
 * Continue wire framing out my application, plan for the development stages. 
 
