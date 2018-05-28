@@ -5,3 +5,29 @@ I was born and raised in Indiana, but recently moved to Colorado. I am currently
 For my practicum project I will be creating an application to aid in the recording of client notes of psychology professionals. The primary focus will be on the implementation of a secure sign-in and the encryption of client data.
 
 The link to my GitHub repository is https://github.com/tnelson006/ClientTracker
+
+Week 1 -
+
+Progress: This week I successfully installed Ubuntu on my machine, and began work on my project concept.
+
+Problems: I originally tried to install Ubuntu on my Mac as a dual boot, but quickly discovered that there was not nearly enough memory on the machine for that to occur. I was then going to try and run Ubuntu in test mode via a flash drive, but I realized that that wasn't going to be ideal either. While the OS would work just fine, you had to setup everything every single time you booted the OS. The wifi password needed to be entered, and saved files would be gone. At that point, I began researching installing Ubuntu on my desktop machine. Thankfully, it was easy to install Ubuntu on desktop machine with it dual booting with my other OS, Windows 10. There are some issues that still need to be resolved, but I will work on those next week.
+
+Plans for next week: Resolving existing issues (no internet), installing LAMP, and continuing work on the project concept.
+
+Week 2 -
+
+Progress: This week I successfully fixed existing issues, installed LAMP, and finished the project concept.
+
+Problems: While installing Ubuntu was fairly straightforward, I initially had no internet connection. My desktop is located on the ground floor of my house, whereas the router and modem are upstairs. I am using a USB 3.0 to Wireless N adapter to connect to the internet. The adapter worked perfectly on my Windows 10 OS, but was not working on my Ubuntu OS. After doing some research, I was able to determine that my peripheral had a faulty driver for Ubuntu 16.04, and a new driver would need to be installed. I tried updating using the drivers that came with the OS by default, but none of those would work. Thankfully, I found an article were the author had fixed the driver issue and had it available to anyone via Github. The issue here is that I would need internet to fix my issue of having no internet. Quite the conundrum! I tethered my iPhone into the desktop and used that connection to download the working driver. Once that was installed, I finally had working internet. *sigh of relief*
+
+Now that I had working internet, I went about installing LAMP. That was fairly straightforward as well, and I uploaded a picture to my Github (titled 'server_working.png') showing that the Apache server is indeed working.
+
+Plans for next week: Working on the annotated bibliography and beginning to understand how to implement key features of the proposed project concept.
+
+Week 3 -
+
+Progress: This week I worked on adding sources to the annotated bibliography and understanding how to implement key features.
+
+Problems: As I do research on encryption, I am learning a lot on such an interesting topic. That being said, many answers come with one or two more questions. I am sure I will figure this all out, but it is currently a little overwhelming.
+
+Plans for next week: Finish the annotated bibliography and begin the design work on how the project will be implemented.
