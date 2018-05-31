@@ -44,6 +44,7 @@ development of the application and utilize AWS for the security and configuratio
 * Added AWS role to invoke lambdas
 * Created Lambda client within the frontend to invoke the GetKoreanSigns lambda
 ## Problems
-* Client form is not displaying correctly
+* Client form is not displaying signs properly
 ## Plans for next week
+* Fix frontend to display signs properly
 * Start work on Translator Lambda
