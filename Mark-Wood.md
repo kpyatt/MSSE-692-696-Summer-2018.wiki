@@ -36,4 +36,14 @@ development of the application and utilize AWS for the security and configuratio
 * Discovering how to invoke Lambda from S3
 ## Plans for next week
 * Invoke Lambda from S3
-*Start work on Translator Lambda
+* Start work on Translator Lambda
+
+# Week 4
+## Progress
+* Added AWS Identity Pool for unauthenticated access to run AWS Lambdas
+* Added AWS role to invoke lambdas
+* Created Lambda client within the frontend to invoke the GetKoreanSigns lambda
+## Problems
+* Client form is not displaying correctly
+## Plans for next week
+* Start work on Translator Lambda
