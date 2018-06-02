@@ -6,7 +6,7 @@ I was born and raised here in Colorado. My recent work experience for the last 1
 
 For my practicum project I have teamed up with Ben Adams to develop an application that will aid in scheduling scorekeepers for adult recreational softball leagues.
 
-The link to my GitHub repository is https://github.com/Carrichka/CarriMartinRepository
+The link to my GitHub repository is https://github.com/Carrichka/Scheduler
 
 Week 1 - 
 1) Progress: This week I successfully installed Linux on my test machine and started familiarizing myself with the new OS.
