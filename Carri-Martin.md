@@ -29,3 +29,11 @@ Week 3 -
 2) Problems : I encountered a number of problems trying to figure out how to develop the foundation for our project code. It has been a while since I took the Enterprise Java classes which subsequently makes for a slow start trying to figure out how best to begin. 
 
 3) Plans for next week: My plans for the next week are to continue developing the project by adding database functionality and proper service structure so that we will have a working project to present to the class.
+
+
+Week 3 - 
+1) Progress: This week I ran into several issues attempting to setup database access. While investigating ways around this I managed to continue on with other aspects of the project. Using a stubbed version I was able to get a number of buttons to function so that the add event form may now be accessed. Once the database connection issue has been sorted out it should only be a simple matter of refactoring for DB access.
+
+2) Problems : Unfortunately, I ran into a number of issues that seem to revolve around known bugs in Glassfish 4.1.1 which is the web server that is integrated with NetBeans. I am currently investigating alternate versions or workarounds. In the meantime, I have managed to establish that the code I've written is not at fault. 
+
+3) Plans for next week: My plans for the next week are to continue developing the project's database functionality as well as services for adding an event and adding a new scorekeeper.
