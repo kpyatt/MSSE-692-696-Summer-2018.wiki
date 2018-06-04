@@ -39,4 +39,17 @@ My project for the practicum is **[Truckin' Delicious](https://github.com/MStash
 * Start Development 
 
 ***
+## **Week 4**
+#### **_Progress_**
+* Project wire framing complete. I've finalized the pages for my application.
+* Project skeleton has been completed and pushed. 
+* Bibliography completed.
+#### **_Problems_**
+* No problems this week except for time :) Between preparing for starting my new job and replacing my now dead car, I've had a hard time finding additional time to work on my project. Things should clear up next week.  
+#### **_Plans for next week_**
+* Start building out main application pages
+* Figure out authentication method I'm using for the site
+* Complete seeding database
+
+***
 ## [The Truckin' Delicious Repository](https://github.com/MStash/TruckinDelicious)
