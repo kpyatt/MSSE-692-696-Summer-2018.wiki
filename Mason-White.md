@@ -17,3 +17,8 @@ Week 3 -
 1) Progress: Overhauled the full front-end navigation logic.  Went with controller inheritance as opposed to class inheritance.   
 2) Problems: Getting child control to inherit functionality, 
 3) Plans for next week: Finish the navigation and be able to submit blood_pressure, blood_sugar, and weight readings to upload to MySQL DB.
+
+Week 4 - 
+1) Progress: Installing login screen, finished push and pulling of data form DB   
+2) Problems: Nothing major, only minor logic error 
+3) Plans for next week: Finish the login and continue testing.  Currently learning Selenium with Python.  Looking to do more testing with it.  
