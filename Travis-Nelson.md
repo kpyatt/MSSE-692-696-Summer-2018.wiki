@@ -31,3 +31,19 @@ Progress: This week I worked on adding sources to the annotated bibliography and
 Problems: As I do research on encryption, I am learning a lot on such an interesting topic. That being said, many answers come with one or two more questions. I am sure I will figure this all out, but it is currently a little overwhelming.
 
 Plans for next week: Finish the annotated bibliography and begin the design work on how the project will be implemented.
+
+Week 4 -
+
+Progress: This week I finished adding fifteen sources to the annotated bibliography and began working on the preliminary design of the proposed project.
+
+Problems: No major problems were encountered this week. Making a preliminary design allows for some assumptions that libraries are going to work as expected and such. When the actual implementation of my design begins, that is when I expect some “problems” to occur, but hopefully a good design will mitigate/reduce as many headaches as possible.
+
+Plans for next week: Turn design doodles in field notebook into a more formal document, such as a database design document and a document containing the class diagrams as they are currently designed. I will also begin work on my presentation, starting with finding an adequate topic.
+
+Week 5 -
+
+Progress: 
+
+Problems: 
+
+Plans for next week: 
