@@ -1,6 +1,14 @@
 Welcome to my page ...
+Sorry it took me sooo long to edit this!
+
 a little about me ...
+Hi, My name is Matt Prater. I currently teach chemistry and Capstone research classes at Highland High School in Gilbert, AZ. Before this, I made radioactive PET (Positron Emission Tomography) drugs at Cardinal Health for 13 years working in quality, manufacturing and R&D positions. As all the drugs I made were radioactive, I had to use synthesis systems to carry out the chemistry. This is where I got hooked on software.
+I am married with two children. My oldest is graduating from high school this year. I like watching hockey (especially my son) and riding my trike (three wheeled bicycle). I am in my 2nd year of the MS Software Engineering program. 
+
 my practicum project ...
+[www.mightymetronome.com](www.mightymetronome.com)
+
+
 
 Week 1 - 
 1) Progress
