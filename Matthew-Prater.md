@@ -11,6 +11,9 @@ my practicum project ...
 Anyone who wishes to see my lab notebook:
 [Lab notebook](https://docs.google.com/document/d/1OMuLRtzjYupfhCS8WmQR-EQS28ZgV3e3dSJ7qp0mycA/edit?usp=sharing)
 
+GitHub repository:
+[praterma2 repo](https://github.com/praterma2)
+
 Week 1 - 
 1) Progress
 2) Problems
