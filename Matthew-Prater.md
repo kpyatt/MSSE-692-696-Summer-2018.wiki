@@ -8,7 +8,8 @@ I am married with two children. My oldest is graduating from high school this ye
 my practicum project ...
 [www.mightymetronome.com](www.mightymetronome.com)
 
-
+Anyone who wishes to see my lab notebook:
+[Lab notebook](https://docs.google.com/document/d/1OMuLRtzjYupfhCS8WmQR-EQS28ZgV3e3dSJ7qp0mycA/edit?usp=sharing)
 
 Week 1 - 
 1) Progress
