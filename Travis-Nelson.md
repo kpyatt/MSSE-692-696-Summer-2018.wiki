@@ -42,6 +42,14 @@ Plans for next week: Turn design doodles in field notebook into a more formal do
 
 Week 5 -
 
+Progress: This week I created my presentation on the Strategy design pattern, and created UML diagrams for the tables that will be in the database and the classes within the data layer (client and server side).
+
+Problems: No problems were encountered this week.
+
+Plans for next week: Give presentation, continue work on UML diagrams, and begin developing code for the client and server.
+
+Week 6 -
+
 Progress: 
 
 Problems: 
