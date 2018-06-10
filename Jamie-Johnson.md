@@ -13,3 +13,23 @@ My practicum revolves around a data collection and monitoring service.  My husba
 1.	Progress: Set up initial meeting time (and hopefully a weekly meeting time) with group of peers not able to attend the traditional meeting time.  
 2.	Problems: 
 3.	Plans for next week:   
+### Week 4:
+1.	Progress:  
+2.	Problems: 
+3.	Plans for next week: 
+### Week 5:
+1.	Progress:  
+2.	Problems: 
+3.	Plans for next week: 
+### Week 6:
+1.	Progress:  
+2.	Problems: 
+3.	Plans for next week: 
+### Week 7:
+1.	Progress:  
+2.	Problems: 
+3.	Plans for next week: 
+### Week 8:
+1.	Progress:  
+2.	Problems: 
+3.	Plans for next week: 
