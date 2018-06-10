@@ -18,9 +18,9 @@ My practicum revolves around a data collection and monitoring service.  My husba
 2.	Problems: There is so much to learn and read.  Every subject I read on just opens up more topics to study.  (Good problem to have).
 3.	Plans for next week:  Work on my skill presentation.  Figure out what topic I am going to present on. 
 ### Week 5:
-1.	Progress:  
-2.	Problems: 
-3.	Plans for next week: 
+1.	Progress:  Met up with Grasshopper group and Dr Pyatt.  Reading up on organizations I heard about from Dr Pyatt.  Reading up on the concept of dual encryption standards.  Working on skill presentation.
+2.	Problems: Always stuggling with how much time I put into reading about how to implement my idea for an application.  I end up going down the rabbit hole.  I am learning a lot but accomplishing little.
+3.	Plans for next week: Skill presentation and work on demo for application to share with Grasshopper group.
 ### Week 6:
 1.	Progress:  
 2.	Problems: 
