@@ -22,18 +22,21 @@ Still working on how one can save and retrieve their own data, for the applicati
 2) Problems - no problems so far 
 3) Plans for next week
 I will be working on profile page for the user, to store their personal information
+
 Week 3 - 
 1) Progress
 Completed the profile page for user, one can update and store their basic personal information (like - name number student id)  
 2) Problems - didnt know how to store multiple phone numbers 
 3) Plans for next week
 I will be working on contact us page for the website
+
 Week 4 - 
 1) Progress
 Still working on contact us page for the website, I want it to go to the dummy email, it works sometimes but not all the time.
 2) Problems - debugging the smtp issue
 3) Plans for next week
 I want to complete the contact us page 
+
 Week 5 - 
 1) Progress
 Still working on contact us page, hope to get it done soon  
