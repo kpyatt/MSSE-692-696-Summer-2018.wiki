@@ -11,8 +11,8 @@ My practicum revolves around a data collection and monitoring service.  My husba
 3.	Plans for next week:   Start working on the annotated bibliography.  Complete database architecture design and implementation.  Set up a meeting with those not able to make the traditional class meeting on Thursdays.  Make sure LAMP server is configured correctly and everything is ready to go for the rest of the course.
 ### Week 3:
 1.	Progress: Set up initial meeting time (and hopefully a weekly meeting time) with group of peers not able to attend the traditional meeting time.  
-2.	Problems: 
-3.	Plans for next week:   
+2.	Problems: Time Commitment Issues kept me from doing as much as I wanted to do this week.
+3.	Plans for next week: Continue working on annotated bibliography.  Work on database design.  Study up on RESTful server design.
 ### Week 4:
 1.	Progress:  
 2.	Problems: 
