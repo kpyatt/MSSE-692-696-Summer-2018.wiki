@@ -14,9 +14,9 @@ My practicum revolves around a data collection and monitoring service.  My husba
 2.	Problems: Time Commitment Issues kept me from doing as much as I wanted to do this week.
 3.	Plans for next week: Continue working on annotated bibliography.  Work on database design.  Study up on RESTful server design.
 ### Week 4:
-1.	Progress:  
-2.	Problems: 
-3.	Plans for next week: 
+1.	Progress:  Met up with alt_time_group aka Grasshopper group. Discussed ongoing planning of our apps.  Continued adding sources to annotated bibliography while doing research on RESTful server design and implementation.
+2.	Problems: There is so much to learn and read.  Every subject I read on just opens up more topics to study.  (Good problem to have).
+3.	Plans for next week:  Work on my skill presentation.  Figure out what topic I am going to present on. 
 ### Week 5:
 1.	Progress:  
 2.	Problems: 
