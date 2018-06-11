@@ -6,7 +6,7 @@ I was born and raised here in Colorado. My recent work experience for the last 1
 
 For my practicum project I have teamed up with Ben Adams to develop an application that will aid in scheduling scorekeepers for adult recreational softball leagues.
 
-The link to my GitHub repository is https://github.com/Carrichka/Scheduler
+The link to my GitHub repository is https://github.com/Carrichka/Scheduler2
 
 Week 1 - 
 1) Progress: This week I successfully installed Linux on my test machine and started familiarizing myself with the new OS.
@@ -31,9 +31,17 @@ Week 3 -
 3) Plans for next week: My plans for the next week are to continue developing the project by adding database functionality and proper service structure so that we will have a working project to present to the class.
 
 
-Week 3 - 
+Week 4 - 
 1) Progress: This week I ran into several issues attempting to setup database access. While investigating ways around this I managed to continue on with other aspects of the project. Using a stubbed version I was able to get a number of buttons to function so that the add event form may now be accessed. Once the database connection issue has been sorted out it should only be a simple matter of refactoring for DB access.
 
 2) Problems : Unfortunately, I ran into a number of issues that seem to revolve around known bugs in Glassfish 4.1.1 which is the web server that is integrated with NetBeans. I am currently investigating alternate versions or workarounds. In the meantime, I have managed to establish that the code I've written is not at fault. 
 
 3) Plans for next week: My plans for the next week are to continue developing the project's database functionality as well as services for adding an event and adding a new scorekeeper.
+
+
+Week 5 - 
+1) Progress: This week I finally got my JDBC database connection to work within my project. Once I had that my login functionality worked and I was able to move on to implementing my use case for adding new scorekeepers to the database. I created a new service for that and verified that my new entries are in the database. I've also managed to set up and start using my GitHub repo. It now has the latest version of my project which helps my teammates with our collaboration.
+
+2) Problems : The issue I ran into with Glassfish is a known bug that is a few years old. The quickest option for working around it was to modify one of the existing sample connection pools through the admin console to use my database. Once the ping from there successfully reached my database the connection was good. 
+
+3) Plans for next week: My plans for the next week are to continue creating new services and implementing use cases for my project. I plan to continue working on getting dynamic html tables and dropdowns to populate within my JSPs with information from my database tables.
