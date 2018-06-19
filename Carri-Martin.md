@@ -45,3 +45,11 @@ Week 5 -
 2) Problems : The issue I ran into with Glassfish is a known bug that is a few years old. The quickest option for working around it was to modify one of the existing sample connection pools through the admin console to use my database. Once the ping from there successfully reached my database the connection was good. 
 
 3) Plans for next week: My plans for the next week are to continue creating new services and implementing use cases for my project. I plan to continue working on getting dynamic html tables and dropdowns to populate within my JSPs with information from my database tables.
+
+
+Week 6 - 
+1) Progress: This week I made a lot of progress on the functionality of my project. I created dynamic dropdown lists and tables that populate with information from the database. I also implemented functionality to add new events to the database.
+
+2) Problems : The issues I ran into this week revolved around tasks that I had never done before. In order to implement dropdowns and tables dynamically with information from my database I had to first understand how that could be accomplished. 
+
+3) Plans for next week: My plans for the next week are to continue creating new services and implementing use cases for my project. I plan to work on getting my dynamic table listing events for the current week to be adjustable so that other date ranges may also be accessed.
