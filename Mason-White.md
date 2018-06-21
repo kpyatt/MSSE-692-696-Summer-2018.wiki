@@ -22,3 +22,19 @@ Week 4 -
 1) Progress: Installing login screen, finished push and pulling of data form DB   
 2) Problems: Nothing major, only minor logic error 
 3) Plans for next week: Finish the login and continue testing.  Currently learning Selenium with Python.  Looking to do more testing with it.  
+
+Week 5 - 
+1) Progress: Developed basic test cases   
+2) Problems: Nothing major, only minor logic errors, issues with IDE file corruption  
+3) Plans for next week: Finish test cases 
+
+Week 6 - 
+1) Progress: Fished login and register     
+2) Problems: had to re-write the DB and the backend 
+3) Plans for next week: Finish the login and continue testing.
+
+Week 7 - 
+1) Progress: App finished, installed stats screen    
+2) Problems: None
+3) Plans for next week: Continue testing with selenium Python. (near completion of full project)
+
