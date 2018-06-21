@@ -48,3 +48,25 @@ development of the application and utilize AWS for the security and configuratio
 ## Plans for next week
 * Fix frontend to display signs properly
 * Start work on Translator Lambda
+
+# Week 5
+## Progress
+* Created a AWS Lambda lesson on how to implement lambdas, invoke them, and also interact with Google Translate API
+* Updated client frontend form to display signs properly
+* Created initial GetTranslator Lambda
+* Created a translator component to invoke the GetTranslator Lambda
+## Problems
+* Issues with the form displaying the returned translation
+## Plans for next week
+* Fix the display issues with the translations
+
+
+# Week 6
+## Progress
+* Continued work on the frontend invoking the GetTranslator Lambda
+* Corrected display issues with the form
+* Added unit tests for the frontend and the translation form
+## Problems
+* Continue to have problems with the async return of translations displaying on the form
+## Plans for next week
+* Combine the translation and Korean sign output
