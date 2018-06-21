@@ -50,7 +50,23 @@ Plans for next week: Give presentation, continue work on UML diagrams, and begin
 
 Week 6 -
 
-Progress: 
+Progress: This week I began coding my Client Tracker project. I first created the classes for my domain layer on the client side, and then moved on to the user interface. Good progress was made, but it was slow going (#UI). I also gave my presentation on the Strategy Design Pattern, and shared the PowerPoint and demo code on Slack.
+
+Problems: No problems were encountered this week.
+
+Plans for next week: Continue work on the client-side application of Client Tracker.
+
+Week 7 -
+
+Progress: This week I continued work on the client-side application of Client Tracker. Nearly all of my energy has gone towards the user interface.
+
+Problems: For reasons that I still haven’t determined, my ListSelectionListener is not working on one of my JList objects. I’ve found a workaround for now that will allow me to move on, but this is an issue that is driving me bonkers and I would like to properly address at a later point. For now, implementing more UI elements and moving towards the creation of my server-side code is more important.
+
+Plans for next week: Complete the first draft of my Client Tracker project, which includes the client and server applications communicating.
+
+Week 8 -
+
+Progress:
 
 Problems: 
 
