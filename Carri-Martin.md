@@ -53,3 +53,11 @@ Week 6 -
 2) Problems : The issues I ran into this week revolved around tasks that I had never done before. In order to implement dropdowns and tables dynamically with information from my database I had to first understand how that could be accomplished. 
 
 3) Plans for next week: My plans for the next week are to continue creating new services and implementing use cases for my project. I plan to work on getting my dynamic table listing events for the current week to be adjustable so that other date ranges may also be accessed.
+
+
+Week 7 - 
+1) Progress: This week I continued to implement new functionality for our project. It now has the ability to change the date range displayed in the event list on the home page to show the current week, last week or the week to come. Additionally, I was able to implement the use case for soft deleting scorekeepers from the active dropdown list. 
+
+2) Problems : The only issues I ran into this week revolved around how to get the prepared SQL query statements in my services to provide information from the database that I needed for different date ranges. This exercise helped me to gain a firmer grasp on SQL query syntax as well as experience manipulating prepared statements. 
+
+3) Plans for next week: My plans for the next week are to continue working on the project's UI and become familiar with style formatting using bootstrap. I also plan on wrapping up work on my annotated bibliography.
