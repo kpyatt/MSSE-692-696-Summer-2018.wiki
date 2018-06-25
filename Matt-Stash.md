@@ -52,4 +52,41 @@ My project for the practicum is **[Truckin' Delicious](https://github.com/MStash
 * Complete seeding database
 
 ***
+## **Week 5**
+#### **_Progress_**
+* Framing of most pages complete
+* Styling started
+#### **_Problems_**
+* Time is a continuous issue. I've started a new job, and have a bunch of knowledge I need to catch up on for my new role. Learning all that along with figuring out MEAN is becoming a challenge.  
+#### **_Plans for next week_**
+* Continue working on page styling
+* Start building out logic
+
+***
+## **Week 6**
+#### **_Progress_**
+* Styling mostly complete
+* API routes for data storage complete
+#### **_Problems_**
+* Time again continues to be an issue due to challenges listed in week 5. I have many of the basic of MEAN down, but need to learn many more complex topics in order to get my application built out.  
+#### **_Plans for next week_**
+* Finish styling
+* Finish logic
+* Continue figuring out specific knowledge areas I need to focus on for completing my application
+
+***
+## **Week 7**
+#### **_Progress_**
+* I've gone through a mid life crisis on my application development. Due to some time constraints I've been running into issues learning some specific things about my tech stack that I need to successfully build out my application. With that being said, I am going through the process of rolling back what I have done and reworking the application as a React Native mobile application, leveraging Google Firebase for authentication and as a NoSQL database. 
+* Aside from being able to move forward a bit quicker due to previous knowledge of this stack, after some soul searching as to the purpose of my application, I came to the conclusion that Truckin Delicious should be a mobile-first application, rather than building out the web component first. Seeing as this is an application for ordering food from food trucks and stands, I see much fewer use from behind a keyboard than I do from a smartphone. This is primarily an application for people on the go, and with smartphones being everywhere, this is a better idea for the long term. 
+#### **_Problems_**
+* See above. I'm now in a time crunch to get the application beyond where I was when attempting to build this out with the MEAN stack. Since I have built applications before with this stack, I should be able to make good progress. However there are a few new technologies I will need to learn how to use in order to incorporate many of the features I want to add in.  
+#### **_Plans for next week_**
+* Build out search, results, and shop pages
+* Rebuild database in Firebase
+* Configure authentication in Firebase
+* Integrate Facebook authentication
+* Integrate MapViews into results and shop pages
+
+***
 ## [The Truckin' Delicious Repository](https://github.com/MStash/TruckinDelicious)
