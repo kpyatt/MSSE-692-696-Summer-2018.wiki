@@ -1,1 +1,1 @@
-<h3>Contact Info:<strong><hr> - e cconway002@regis.edu<hr> p 715.892.9634</strong></h3>
+ 
