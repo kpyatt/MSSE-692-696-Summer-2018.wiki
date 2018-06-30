@@ -61,3 +61,11 @@ Week 7 -
 2) Problems : The only issues I ran into this week revolved around how to get the prepared SQL query statements in my services to provide information from the database that I needed for different date ranges. This exercise helped me to gain a firmer grasp on SQL query syntax as well as experience manipulating prepared statements. 
 
 3) Plans for next week: My plans for the next week are to continue working on the project's UI and become familiar with style formatting using bootstrap. I also plan on wrapping up work on my annotated bibliography.
+
+
+Week 8 - 
+1) Progress: This week I worked with bootstrap for the first time. It was fun playing with all of the user interface design options that it offers. I also wrapped up my annotated bibliography and made sure that it uploaded successfully to my repo. 
+
+2) Problems : I didn't really encounter any problems with the project this week. Instead, I took some time to fix MySQL database issues on my desktop. In this process I found out that simply uninstalling the MySQL application doesn't remove all of the folders. They must be manually deleted from other locations in order to install a fresh copy. 
+
+3) Plans for next week: My plans for the next week are to look into options for creating websockets and/or RESTfull services for our project in the coming weeks of the Practicum II.
