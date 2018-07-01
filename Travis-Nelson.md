@@ -66,7 +66,15 @@ Plans for next week: Complete the first draft of my Client Tracker project, whic
 
 Week 8 -
 
-Progress:
+Progress: This week I was able to complete the client-side user interface and begin work on the server. While there is more work to be done on the server, the adding and deleting of clients is currently functioning and will provide a solid foundation for completing the other application use cases.
+
+Problems: Nothing this week was overly bad, but there were definitely some challenges in getting the client and server communicating back and forth. Once that communication was formalized, creating and integrating the database into the server-side operations was a long series of trial and error.
+
+Plans for next week: Complete the implementation of the remaining use cases, which include the adding, editing, and deleting of client notes.
+
+Week 9 -
+
+Progress: 
 
 Problems: 
 
