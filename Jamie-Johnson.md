@@ -1,6 +1,9 @@
 Hello!  My name is Jamie Johnson.  I am currently the Google bike recovery manager / data analyst at the Googleplex in Mountain View, CA.  I spend my days tracking down stray gbikes from all the other tech campuses, private residences, and creeks that the bikes end up at.  I also attempt to discern patterns and trends to make operations more efficient.  I was hired right after the Wall Street Journal published an article about Google not being able to keep track of their bikes.  Our department has come quite a long way in the past six or so months.
 
 My practicum revolves around a data collection and monitoring service.  My husband and I build an aquaponic system in our back yard which uses IBC totes to store fish… which in turn fertilize a small garden.  It’s a closed system and everything that can go wrong seems to find a way to do so.  We set up a series of sensors to monitor various attributes of the system but haven’t yet set up a system to monitor these sensors.  My practicum project will be an automated monitoring service for sets of sensors (grouped into a station setup).  Data visualization and alerts will hopefully be included if I don’t run out of time.   
+
+https://github.com/thegamebabe/AMS
+
 ### Week 1:
 1.	Progress: Read syllabus and posted introduction in Worldclass course shell.  
 2.	Problems: I wasn’t able to attend the group meeting.  
