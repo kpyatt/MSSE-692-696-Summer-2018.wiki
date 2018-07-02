@@ -1,5 +1,6 @@
 My project link: <a href="https://github.com/agile4java/MSSE692_software_practicum">My eBay Project</a>
 <hr>
+My Annotated Bibliography: <a href="">My eBay Project</a>
 <div><h2>Week 1 - 3 P's</h2>
 <ul><li><h3>Problems</h3>
 <p>
