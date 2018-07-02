@@ -29,9 +29,9 @@ https://github.com/thegamebabe/AMS
 2.	Problems: I spent all week trying to configure my database into my project and am pretty sure the project is corrupt at this point.  I can not edit any of the java files from within NetBeans without it freezing up my entire system.  I can run the project and mess with the configuration wizards but not any of the java files.  
 3.	Plans for next week: I will need to remake my project and reconfigure all the database functionality.
 ### Week 7:
-1.	Progress:  
-2.	Problems: 
-3.	Plans for next week: 
+1.	Progress:  Installed/configured Maven.  Downloaded STS and created a Spring Boot AMS project.  Updated maven dependencies for MySQL database integration and Spring security.  Configured basic security.  Created landing and basic profile pages and controllers. Currently able to display user information once logged in but nothing is stopping someone from accessing a blank profile page.  
+2.	Problems: Having issues with Spring Security.  I need to do more research on how to dynamically propogate registered user list from the database.  For now, I disabled the Spring security until I get it figured out.
+3.	Plans for next week: Need to figure out my security issue and create an error page so I don't continue getting generic error.  Need to integrate station lists into the profile page as clickable links or as a dropdown list to be selectable.
 ### Week 8:
 1.	Progress:  
 2.	Problems: 
