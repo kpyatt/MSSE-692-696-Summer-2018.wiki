@@ -33,6 +33,6 @@ https://github.com/thegamebabe/AMS
 2.	Problems: Having issues with Spring Security.  I need to do more research on how to dynamically propogate registered user list from the database.  For now, I disabled the Spring security until I get it figured out.
 3.	Plans for next week: Need to figure out my security issue and create an error page so I don't continue getting generic error.  Need to integrate station lists into the profile page as clickable links or as a dropdown list to be selectable.
 ### Week 8:
-1.	Progress:  
-2.	Problems: 
-3.	Plans for next week: 
+1.	Progress:  Updated database to contain stations and stationData. Linked stations and users together in database and project.  Created a stationDataController to go with userDataController.  Profile page now loads a list of all stations belonging to the logged in user but they are not clickable or in a drop down list.  
+2.	Problems: Home.html stopped displaying.  Still haven't successfully brought in Spring Security so I am still using my ghetto "temp" security placeholder login screen.  When I move the Controllers into a controller package they aren't found by the application.  I am researching how to fix this.  I don't currently have an index/landing page.
+3.	Plans for next week: Create a index/landing page.  Figure out controller and domain package issues.  Create custom error page.  Figure out security configuration issue.  Station list should be interactive.  Possibly work on form validation.
