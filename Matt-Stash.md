@@ -89,4 +89,18 @@ My project for the practicum is **[Truckin' Delicious](https://github.com/MStash
 * Integrate MapViews into results and shop pages
 
 ***
+## **Week 8**
+#### **_Progress_**
+* After going back and forth, I've settled on building my project with the MERN stack, replacing Angular with React. Funny enough this was the original stack I wanted to build my project out with, and after going back and forth I realized this is the best decision for me, both for working on this project and advancing my knowledge for my career. 
+* Working with Node and MongoDB is also going to be very beneficial for some projects I have coming up, so going with this over Firebase is a much better decision. 
+* This week, I got through finishing most of my API for my back end. All routes for Users and Eateries have been completed, and all routes have been tested via Postman to ensure that data is making its way through the API and into the database. 
+* Authentication has also been configured and tested. Accounts can be created, logged into, and can access protected routes. I've also added a salt to the passwords to ensure security on credentials. 
+* Front end build out has started and is on going.
+#### **_Problems_**
+* No real challenges this week. After coming to a good place with my choice of technology, I was able to make a lot of good progress through the week. Along with my build, I was also able to learn about a bunch of JS libraries helping in various areas of my application, including password encryption and data validation. 
+#### **_Plans for next week_**
+* Continue building out the front end
+* Make additions to the API as needed
+
+***
 ## [The Truckin' Delicious Repository](https://github.com/MStash/TruckinDelicious)
