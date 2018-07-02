@@ -14,7 +14,5 @@ Anyone who wishes to see my lab notebook:
 GitHub repository:
 [praterma2 repo](https://github.com/praterma2)
 
-Week 1 - 
-1) Progress
-2) Problems
-3) Plans for next week
+Annotated Bibliography
+[mightyMetronome AB .rdf format](https://drive.google.com/open?id=19qGKodyk8lptB_3UGyVDzFHzqIkQgAYa)
