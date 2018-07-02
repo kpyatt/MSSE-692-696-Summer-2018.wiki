@@ -4,6 +4,8 @@ A little about me, I am a MySQL and Postgres Database and Cloudera Hadoop admini
 
 I am working with Carrie Martin, to deliver a application to schedule scorekeepers for baseball field for men's and co-ed baseball games.
 
+The link to our GitHub repository is https://github.com/Carrichka/Scheduler2
+
 Week 1: 
 1) Progress:
 Got the initial syllabus, and tried to get an understanding of the overall class.
