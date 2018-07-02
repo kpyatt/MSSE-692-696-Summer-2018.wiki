@@ -25,9 +25,9 @@ https://github.com/thegamebabe/AMS
 2.	Problems: Always stuggling with how much time I put into reading about how to implement my idea for an application.  I end up going down the rabbit hole.  I am learning a lot but accomplishing little.
 3.	Plans for next week: Skill presentation and work on demo for application to share with Grasshopper group.
 ### Week 6:
-1.	Progress:  
-2.	Problems: 
-3.	Plans for next week: 
+1.	Progress:  Met up with Grasshopper group and demoed skills presentations.  Created a bare bones project and database and got the project running.  Can pull data from my database and display.
+2.	Problems: I spent all week trying to configure my database into my project and am pretty sure the project is corrupt at this point.  I can not edit any of the java files from within NetBeans without it freezing up my entire system.  I can run the project and mess with the configuration wizards but not any of the java files.  
+3.	Plans for next week: I will need to remake my project and reconfigure all the database functionality.
 ### Week 7:
 1.	Progress:  
 2.	Problems: 
