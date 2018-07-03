@@ -15,3 +15,45 @@ GitHub repository:
 
 Annotated Bibliography
 [mightyMetronome AB .rdf format](https://drive.google.com/open?id=19qGKodyk8lptB_3UGyVDzFHzqIkQgAYa)
+
+**The 3 P's**
+Week 1
+Progress- Installed LAMP on pc, started lab notebook, purchased mightymetronome.com domain
+Problems- I want to host domain but i  need to be running linux on pc for host to be running
+Plans- Start on mightyMetronome (MM) troubleshooting
+
+Week 2
+Progress- Set up LAMP on raspberry pi, tried to set up owncloud on pc
+Problems- Issues with owncloud install (see notebook). Issues with php7 raspberry pi install.
+Plans- Finish raspberry pi LAMP.
+
+Week 3
+Progress- PHP7 on raspberry pi was found to be related to raspberry pi 2 and not raspberry pi 3. Installed php5 without incident. 
+Problems- Raspberry pi keeps sleeping and stops hosting.
+Plans- Investigate raspberry pi sleeping, work on MM
+
+Week 4
+Progress- Sleeping was caused by wifi. What able to eliminate wifi sleeping. Problem solved!
+Problems- Need to fix timing on MM
+Plans- Work on presentation and MM timing issues.
+
+Week 5
+Progress- Created presentation for Raspberry pi for class
+Problems- Current, the MM only has one delay in which both tone time (issues cue) and offset (toneTime - beatTime) is obtained. If beatTime comes after toneTime, math will be incorrect.
+Plans- To solve the MM timing issue, i will try even and odd methods for half time loops.
+
+Week 6
+Progress- Finished even/odd MM loops setup. MM works!
+Problems- Can i use a global variable to count loops? Is this effictive or may it cause problems down the road? I will ask during presentation.
+Plans- work on presentation and demo for MM project
+
+Week 7
+Progress- Created presentation and demo movie for project presentation
+Problems- Minimizing size of movie demo (solution: youtube!)
+Plans- Adding functionality to mightyMetronome (varying timing, cues, etc.), Work on annotated bibliography. Learn Zotero for AB
+
+Week 8
+Progress- Completed AB in Zotero, started MM functionality edits 
+Problems- Need to switch MM to functions to methods. This will improve flow and presentation.
+Plans- Continuing to add functionality and methods.
+
