@@ -8,6 +8,8 @@ For my practicum project I have teamed up with Ben Adams to develop an applicati
 
 The link to my GitHub repository is https://github.com/Carrichka/Scheduler2
 
+MSSE 692 Practicum I
+
 Week 1 - 
 1) Progress: This week I successfully installed Linux on my test machine and started familiarizing myself with the new OS.
 
@@ -69,3 +71,12 @@ Week 8 -
 2) Problems : I didn't really encounter any problems with the project this week. Instead, I took some time to fix MySQL database issues on my desktop. In this process I found out that simply uninstalling the MySQL application doesn't remove all of the folders. They must be manually deleted from other locations in order to install a fresh copy. 
 
 3) Plans for next week: My plans for the next week are to look into options for creating websockets and/or RESTfull services for our project in the coming weeks of the Practicum II.
+
+MSSE 696 Practicum II
+
+Week 1 - 
+1) Progress: This week I researched my options for adding a cloud based component to our project. Among the numerous options available I found an interesting Platform as a Service option from Red Hat called OpenShift. It is a public cloud offering a starter tier for individual experimentation and development. 
+
+2) Problems : I encountered no problems this week as my efforts were focused solely on research. 
+
+3) Plans for next week: My plans for the next week are to look more deeply into OpenShift. I also plan to research RESTful service development and refresh myself on that development process.
