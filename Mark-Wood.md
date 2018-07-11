@@ -60,7 +60,6 @@ development of the application and utilize AWS for the security and configuratio
 ## Plans for next week
 * Fix the display issues with the translations
 
-
 # Week 6
 ## Progress
 * Continued work on the frontend invoking the GetTranslator Lambda
@@ -70,3 +69,35 @@ development of the application and utilize AWS for the security and configuratio
 * Continue to have problems with the async return of translations displaying on the form
 ## Plans for next week
 * Combine the translation and Korean sign output
+
+# Week 7
+## Progress
+* Fixed async calls using Promises to handle calls to the Lambda services and then to update the UI forms
+* Updated app to Angular 6
+* Updated app to a Responsive API using Google Material Design, Angular Material Design and Angular Flex Layout
+* Added navbar and updated forms to use Angular Material Icons.
+## Problems
+* Attempted to create a game component within Angular, but it wouldn't display within UI
+## Plans for next week
+* Continue game development outside of Angular
+
+# Week 8
+## Progress
+* Created sign language game using Phaser.io which is outside of the main Angular application
+## Problems
+* Game play issues with images and player interaction with game objects
+* Incorrect scoring when player interacts, "collides", with images
+## Plans for next week
+* Fix game play issues
+* Fix image sizing and player interaction, "collide", with game objects
+
+# Week 9
+## Progress
+* Fixed sign images within game to enhance UI
+* Fixed game play issues with player interaction, "collides", with game objects
+* Created a second arcade shooter game to give users multiple game choices
+## Problems
+* Implementing the game within the main app using an Angular component
+* Issues with the second game and creating interaction with the shooter and images
+## Plans for next week
+* Implementing the games within the main app
