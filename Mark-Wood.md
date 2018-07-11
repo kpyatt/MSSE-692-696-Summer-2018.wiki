@@ -5,25 +5,11 @@ will be used to host the application in Amazon Web Services. This will allow me 
 development of the application and utilize AWS for the security and configuration of the resources.
 
 # MSSE 692 - Practicum I
-- [Week 1](#Week-1)
-- [Week 2](#Week-2)
-- [Week 3](#Week-3)
-- [Week 4](#Week-4)
-- [Week 5](#Week-5)
-- [Week 6](#Week-6)
-- [Week 7](#Week-7)
-- [Week 8](#Week-8)
+[Week 1](#Week-1) &ensp;[Week 3](#Week-3) &ensp;[Week 5](#Week-5) &ensp;[Week 7](#Week-7)<br/>
+[Week 2](#Week-2) &ensp;[Week 4](#Week-4) &ensp;[Week 6](#Week-6) &ensp;[Week 8](#Week-8)
 # MSSE 696 - Practicum II
-- [Week 9](Week-9)
-- [Week 10](Week-10)
-- [Week 11](Week-12)
-- [Week 12](Week-12)
-- [Week 13](Week-13)
-- [Week 14](Week-14)
-- [Week 15](Week-15)
-- [Week 16](Week-16)
-- [Week 17](Week-17)
-- [Week 18](Week-18)
+[Week 9](Week-9) &ensp;[Week 11](Week-11) &ensp;[Week 13](Week-13) &ensp;[Week 15](Week-15)<br/>
+[Week 10](Week-10) &ensp;[Week 12](Week-12) &ensp;[Week 14](Week-14) &ensp;[Week 16](Week-16)
 
 # Week 1
 ## Progress
