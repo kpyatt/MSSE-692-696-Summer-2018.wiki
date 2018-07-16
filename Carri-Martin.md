@@ -80,3 +80,10 @@ Week 1 -
 2) Problems : I encountered no problems this week as my efforts were focused solely on research. 
 
 3) Plans for next week: My plans for the next week are to look more deeply into OpenShift. I also plan to research RESTful service development and refresh myself on that development process.
+
+Week 2 - 
+1) Progress: This week I researched RESTful service development to refresh myself on the process as well as all of the various options. I also met with my teammates Ben and Chad to discuss the application we are going to build in this class. 
+
+2) Problems : I encountered no problems this week with my research efforts.  
+
+3) Plans for next week: My plans for the next week are to continue working with the team to further flesh out our design and functional requirements documentation in preparation for subsequent development.
