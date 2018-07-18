@@ -114,15 +114,11 @@ My project link:
     <ul>
         <li>
             <h3>Problems</h3>
-            <p>
-
-            </p>
+            <p></p>
         </li>
         <li>
             <h3>Progress</h3>
-            <p>
-
-            </p>
+            <p></p>
         </li>
         <li>
             <h3>Plans</h3>
@@ -150,7 +146,6 @@ My project link:
                 preferences and products that are currently selling, is a continuous challenge and time-intensive task. In
                 addition, making a profit and not ending up with unsold inventory is a vital aspect of running a successful
                 online business.
-
             </p>
         </li>
         <li>
@@ -171,17 +166,28 @@ My project link:
         <li>
             <h3>Problems</h3>
             <p>
-                Migrated to an Ubuntu-only development environment. Some difficulty configuring the development environment. Specifically, while I created my development folders in the correct location, where node.js was installed was a directory under root ownership. Rather than have to use "sudo" each time a package was installed, I was able to reassign permissions for the folder where nodejs is installed.
+                Migrated to an Ubuntu-only development environment. Some difficulty configuring the development environment. Specifically,
+                while I created my development folders in the correct location, where node.js was installed was a directory
+                under root ownership. Rather than have to use "sudo" each time a package was installed, I was able to reassign
+                permissions for the folder where nodejs is installed.
             </p>
-            <p>Dual-install on new laptop went smoothly. I spent a lot of time however, backing up the old laptop to an external hdd. Bringing those files into the Windows partition of my dual-boot dev laptop worked relatively well, but some files and dependencies broke when brought into the ubuntu half.
+            <p>
+                Dual-install on new laptop went smoothly. I spent a lot of time however, backing up the old laptop to an external hdd. Bringing
+                those files into the Windows partition of my dual-boot dev laptop worked relatively well, but some files
+                and dependencies broke when brought into the ubuntu half.
             </p>
             <p></p>
         </li>
         <li>
             <h3>Progress</h3>
-            <p>Rather than have to use "sudo" each time a package was installed, I was able to reassign permissions for the folder where nodejs is installed.
+            <p>
+                Rather than have to use "sudo" each time a package was installed, I was able to reassign permissions for the folder where
+                nodejs is installed.
             </p>
-            <p>After struggling with backing up project files, copying them to the windows partition on my dual boot development laptop, then mounting that drive in ubuntu and importing them, I realized I could simply push what I needed to my github account and then clone the repositories down to my ubuntu OS.
+            <p>
+                After struggling with backing up project files, copying them to the windows partition on my dual boot development laptop,
+                then mounting that drive in ubuntu and importing them, I realized I could simply push what I needed to my
+                github account and then clone the repositories down to my ubuntu OS.
             </p>
         </li>
         <li>
