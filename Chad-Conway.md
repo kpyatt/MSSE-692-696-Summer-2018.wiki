@@ -23,6 +23,7 @@ My project link:
             <h3>Plans</h3>
             <p></p>
         </li>
+    </ul>
 </div>
 <div>
     <h2>Week 7 - 3 P's</h2>
@@ -43,6 +44,7 @@ My project link:
             <h3>Plans</h3>
             <p></p>
         </li>
+    </ul>
 </div>
 <div>
     <h2>Week 6 - 3 P's</h2>
@@ -63,6 +65,7 @@ My project link:
             <h3>Plans</h3>
             <p></p>
         </li>
+    </ul>
 </div>
 <div>
     <h2>Week 5 - 3 P's</h2>
@@ -83,6 +86,7 @@ My project link:
             <h3>Plans</h3>
             <p></p>
         </li>
+    </ul>
 </div>
 <div>
     <h2>Week 4 - 3 P's</h2>
@@ -103,6 +107,7 @@ My project link:
             <h3>Plans</h3>
             <p></p>
         </li>
+    </ul>
 </div>
 <div>
     <h2>Week 3 - 3 P's</h2>
@@ -123,6 +128,7 @@ My project link:
             <h3>Plans</h3>
             <p></p>
         </li>
+    </ul>
 </div>
 <div>
     <h2>Week 2 - 3 P's</h2>
@@ -157,6 +163,7 @@ My project link:
                 from these resources.
             </p>
         </li>
+    </ul>
 </div>
 <div>
     <h2>Week 1 - 3 P's</h2>
@@ -195,6 +202,7 @@ My project link:
                 point we're planning to use my eBay online retail project from the first 8 weeks.
             </p>
         </li>
+    </ul>
 </div>
 <hr>
 <h1>Practicum Summer 2018 8-Week 1</h1>
@@ -218,6 +226,7 @@ My project link:
             <h3>Plans</h3>
             <p></p>
         </li>
+    </ul>
 </div>
 <div>
     <h2>Week 2 - 3 P's</h2>
@@ -234,6 +243,7 @@ My project link:
             <h3>Plans</h3>
             <p></p>
         </li>
+    </ul>
 </div>
 <div>
     <h2>Week 3 - 3 P's</h2>
@@ -250,6 +260,7 @@ My project link:
             <h3>Plans</h3>
             <p></p>
         </li>
+    </ul>
 </div>
 <div>
     <h2>Week 4 - 3 P's</h2>
@@ -266,6 +277,7 @@ My project link:
             <h3>Plans</h3>
             <p></p>
         </li>
+    </ul>
 </div>
 <div>
     <h2>Week 5 - 3 P's</h2>
@@ -282,6 +294,7 @@ My project link:
             <h3>Plans</h3>
             <p></p>
         </li>
+    </ul>
 </div>
 <div>
     <h2>Week 6 - 3 P's</h2>
@@ -298,6 +311,7 @@ My project link:
             <h3>Plans</h3>
             <p></p>
         </li>
+    </ul>
 </div>
 <div>
     <h2>Week 7 - 3 P's</h2>
@@ -314,6 +328,7 @@ My project link:
             <h3>Plans</h3>
             <p></p>
         </li>
+    </ul>
 </div>
 <div>
     <h2>Week 8 - 3 P's</h2>
@@ -334,4 +349,5 @@ My project link:
             <h3>Plans</h3>
             <p></p>
         </li>
+    </ul>
 </div>
