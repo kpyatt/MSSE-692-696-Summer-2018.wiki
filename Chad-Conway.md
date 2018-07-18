@@ -9,15 +9,11 @@ My project link:
     <ul>
         <li>
             <h3>Problems</h3>
-            <p>
-
-            </p>
+            <p></p>
         </li>
         <li>
             <h3>Progress</h3>
-            <p>
-
-            </p>
+            <p></p>
         </li>
         <li>
             <h3>Plans</h3>
@@ -30,15 +26,11 @@ My project link:
     <ul>
         <li>
             <h3>Problems</h3>
-            <p>
-
-            </p>
+            <p></p>
         </li>
         <li>
             <h3>Progress</h3>
-            <p>
-
-            </p>
+            <p></p>
         </li>
         <li>
             <h3>Plans</h3>
@@ -51,15 +43,11 @@ My project link:
     <ul>
         <li>
             <h3>Problems</h3>
-            <p>
-
-            </p>
+            <p></p>
         </li>
         <li>
             <h3>Progress</h3>
-            <p>
-
-            </p>
+            <p></p>
         </li>
         <li>
             <h3>Plans</h3>
@@ -72,15 +60,11 @@ My project link:
     <ul>
         <li>
             <h3>Problems</h3>
-            <p>
-
-            </p>
+            <p></p>
         </li>
         <li>
             <h3>Progress</h3>
-            <p>
-
-            </p>
+            <p></p>
         </li>
         <li>
             <h3>Plans</h3>
@@ -93,15 +77,11 @@ My project link:
     <ul>
         <li>
             <h3>Problems</h3>
-            <p>
-
-            </p>
+            <p></p>
         </li>
         <li>
             <h3>Progress</h3>
-            <p>
-
-            </p>
+            <p></p>
         </li>
         <li>
             <h3>Plans</h3>
