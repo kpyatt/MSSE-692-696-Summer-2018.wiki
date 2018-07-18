@@ -74,6 +74,22 @@ Plans for next week: Complete the implementation of the remaining use cases, whi
 
 Week 9 -
 
+Progress: This week I worked on implementing the full client-server functionality for the creation, alteration, and deletion of client notes. This includes the user interface, socket communication protocols, and the server’s interaction with the database. I also implemented an initialization protocol that loads existing client data to the client-side.
+
+Problems: There were no major issues encountered this week. Last week’s head scratching really helped make this week much easier! The most challenging portion of this week was creating the initialization protocol. Ensuring that the client and server were effectively communicating the existing data was important problem to solve.
+
+Plans for next week: Implement the ability to sign in and create new users from the client-side.
+
+Week 10 -
+
+Progress: This week I created the user interface and client-server interaction for signing in and creating new users. At this point, the entire functionality of the application is implemented, minus encryption.
+
+Problems: There were no major issues this week, but it was a lot of effort creating the new user interfaces, two new protocols, and ensuring login and user creation was working correctly.
+
+Plans for next week: Implementing encryption and password hashing is the plan for the following week.
+
+Week 11 -
+
 Progress: 
 
 Problems: 
