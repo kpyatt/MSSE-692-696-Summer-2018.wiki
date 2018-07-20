@@ -90,6 +90,14 @@ Plans for next week: Implementing encryption and password hashing is the plan fo
 
 Week 11 -
 
+Progress: This week I implemented the hashing of passwords (SHA-512) and the encryption/decryption of user data via the AES (256-bit) algorithm.
+
+Problems: Deciding on which hashing algorithms to use and how to actual implement the encryption/decryption logic was a tad bit tricky. I also needed to update the database to handle all of the encrypted data (dates were previously stored as… dates!).
+
+Plans for next week: Begin (and hopefully finish) moving ClientTrackerServer and the database to Amazon Web Services.
+
+Week 12 -
+
 Progress: 
 
 Problems: 
