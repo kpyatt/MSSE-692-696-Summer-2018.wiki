@@ -87,3 +87,10 @@ Week 2 -
 2) Problems : I encountered no problems this week with my research efforts.  
 
 3) Plans for next week: My plans for the next week are to continue working with the team to further flesh out our design and functional requirements documentation in preparation for subsequent development.
+
+Week 3 - 
+1) Progress: This week I finalized the way I plan to build my RESTful services. I have never before had the opportunity to work with Spring Boot or Maven. In the Enterprise Java class I took on RESTful services what we covered was far more fundamental in order to understand the underlying concepts.
+
+2) Problems : I encountered no problems this week with my research efforts.  
+
+3) Plans for next week: My plans for the next week are to continue working with the team to further flesh out our design and functional requirements documentation in preparation for subsequent development.
