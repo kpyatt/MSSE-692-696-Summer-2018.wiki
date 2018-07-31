@@ -3,7 +3,7 @@ Hello!  My name is Jamie Johnson.  I am currently the Google bike recovery manag
 My practicum revolves around a data collection and monitoring service.  My husband and I build an aquaponic system in our back yard which uses IBC totes to store fish… which in turn fertilize a small garden.  It’s a closed system and everything that can go wrong seems to find a way to do so.  We set up a series of sensors to monitor various attributes of the system but haven’t yet set up a system to monitor these sensors.  My practicum project will be an automated monitoring service for sets of sensors (grouped into a station setup).  Data visualization and alerts will hopefully be included if I don’t run out of time.   
 
 https://github.com/thegamebabe/AMS
-
+# MSSE 696 Practicum I
 ### Week 1:
 1.	Progress: Read syllabus and posted introduction in Worldclass course shell.  
 2.	Problems: I wasn’t able to attend the group meeting.  
@@ -36,3 +36,8 @@ https://github.com/thegamebabe/AMS
 1.	Progress:  Updated database to contain stations and stationData. Linked stations and users together in database and project.  Created a stationDataController to go with userDataController.  Profile page now loads a list of all stations belonging to the logged in user but they are not clickable or in a drop down list.  
 2.	Problems: Home.html stopped displaying.  Still haven't successfully brought in Spring Security so I am still using my ghetto "temp" security placeholder login screen.  When I move the Controllers into a controller package they aren't found by the application.  I am researching how to fix this.  I don't currently have an index/landing page.
 3.	Plans for next week: Create a index/landing page.  Figure out controller and domain package issues.  Create custom error page.  Figure out security configuration issue.  Station list should be interactive.  Possibly work on form validation.
+# MSSE 696 Practicum II
+### Week 1:
+1.	Progress:  Figured out how to add packages to my project (for better organization).  Spent the majority of the week trying to add basic security to the site.  
+2.	Problems:  Security Security Security. I can add the security dependencies to the site but only if I hard code the list of users who are able to use the site.  I am working on populating this list from the database but it gets rather complicated pretty quickly.  It appears that many of the demos and tutorials base login by roles which I currently don't have in my application.  I am trying to figure out if there is a reason to add roles to my application or if I should just continue with a single role type.  I am also researching how to dynamically populate drop down menus with information since I am pretty sure I will be doing this a lot in my application.
+3.	Plans for next week: Create a index/landing page.  Dynamic form data generation, data validation. Custom error pages (or anything but the Whitelabel error page which I currently have).
