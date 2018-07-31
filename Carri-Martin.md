@@ -6,7 +6,7 @@ I was born and raised here in Colorado. My recent work experience for the last 1
 
 For my practicum project I have teamed up with Ben Adams to develop an application that will aid in scheduling scorekeepers for adult recreational softball leagues.
 
-The link to my GitHub repository is https://github.com/Carrichka/Scheduler2
+Practicum I - The link to my GitHub repository is https://github.com/Carrichka/Scheduler2
 
 MSSE 692 Practicum I
 
@@ -94,3 +94,10 @@ Week 3 -
 2) Problems : I encountered no problems this week with my research efforts.  
 
 3) Plans for next week: My plans for the next week are to continue working with the team to further flesh out our design and functional requirements documentation in preparation for subsequent development.
+
+Week 4 - 
+1) Progress: This week I successfully created a working foundation for my Spring Boot RESTful services. 
+
+2) Problems : Unfortunately this week our team collaboration efforts hit a point of no return that caused one team member to leave the group. From this point on, Ben and I will return to our original team and our original project. I will still be focused on developing RESTful services while Ben develops the front end to consume those services. By going back to our original project we have the benefit of a database design that has already been finalized and tested.  
+
+3) Plans for next week: My plans for the next week are to move forward with my RESTful service implementation efforts. Although I am developing them locally for now, we are still planning to move them to our new Microsoft Azure cloud environment along with our database.
