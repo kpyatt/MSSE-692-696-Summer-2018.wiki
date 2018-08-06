@@ -14,7 +14,9 @@ The application is called Newman, and it is an invoicing application for small b
 * Delete Client
 * View Total Due (Client level)
 * View Total Due (Account level)
+
 Post deployment there are other required pieces that need to be put into the application in order for me to consider it 'complete':
+
 * Add multiple jobs per client
 * Add job details
 * Add editor for details to retain formatting
