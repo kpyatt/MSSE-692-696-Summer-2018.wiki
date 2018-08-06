@@ -1,7 +1,27 @@
 # Welcome!
 Hey everyone, I'm Matt Stash. I'm based out of Shelton, Connecticut, which is in the south-western area of the state (close to New Haven, the home of the best pizza on Earth. No, NYC pizza is not better. Neither is Chicago. _Trust me_. Also the birthplace of the Hamburger. People dump on Connecticut all the time for how terrible the state is run and how expensive it is to live here (all true!), however there is no denying that as a foodie this is an excellent place to live!). I'm a Software Engineer working mostly on front end development. I'm in the process of leaving my current job as a developer for an equity compensation management company in the area, and starting as a Front End Software Engineer at the Subway World Headquarters in Milford, Connecticut in a few weeks. It's going to be a very interesting transition. I'm going from working on applications that dozens to hundreds of people use daily, to working on applications that get thousands of page hits a second. I'm excited to start thinking about the challenge of developing not just to make it work, but to make it work with _so_ many users daily.
 
-My project for the practicum is **[Truckin' Delicious](https://github.com/MStash/TruckinDelicious)**. You can go to my **[repo](https://github.com/MStash/TruckinDelicious)** to read details in the design document, but at a high level this application will be for food trucks (and smaller stand-style businesses) to offer online ordering for their customers. There are other applications like this out there already for larger businesses (restaurants, chains, etc.), however after doing a little research they take a good amount of the profit away from the business for each transaction (Eat24, for example, takes a 12.5% commission per transaction). The goal for the application is for a place that these smaller businesses can advertise and offer online ordering to their customers, at a more reasonable rate. Along with this, I want to build an application that is intuitive to use for the customer, and gives them a pleasant experience through the searching and ordering process.
+~~My project for the practicum is **[Truckin' Delicious](https://github.com/MStash/TruckinDelicious)**. You can go to my **[repo](https://github.com/MStash/TruckinDelicious)** to read details in the design document, but at a high level this application will be for food trucks (and smaller stand-style businesses) to offer online ordering for their customers. There are other applications like this out there already for larger businesses (restaurants, chains, etc.), however after doing a little research they take a good amount of the profit away from the business for each transaction (Eat24, for example, takes a 12.5% commission per transaction). The goal for the application is for a place that these smaller businesses can advertise and offer online ordering to their customers, at a more reasonable rate. Along with this, I want to build an application that is intuitive to use for the customer, and gives them a pleasant experience through the searching and ordering process.~~
+
+Well, I've run into a bit of an issue with time between the practicum, two new jobs, and a separate project I have been working on for a friend's business. After speaking with Dr Pyatt, I have switched the scope of my project from Truckin' over to this other project I have been working on. I'd rather have full time to work on a single project, rather than splitting my time between two and having questionable quality going into both. Since I have been building this other application out with the technologies I have learned through the time in this class, it made sense to move my full attention over to this other application. 
+
+The application is called Newman, and it is an invoicing application for small businesses. Users are able to sign up and add clients to their account, tracking individual work completed for each client and viewing total amounts due. The application is built with React on the front end, and utilizes Firebase as the back end for authentication and data management. Data will be stored in the Firestore NoSQL database. Short term goals for deployment include:
+* Authentication
+* View Clients
+* View Client Details
+* Add Client
+* Edit Client
+* Delete Client
+* View Total Due (Client level)
+* View Total Due (Account level)
+Post deployment there are other required pieces that need to be put into the application in order for me to consider it 'complete':
+* Add multiple jobs per client
+* Add job details
+* Add editor for details to retain formatting
+* * Markdown, text editor, etc.
+* Print client invoice per job 
+* Print client invoice all jobs
+* Print account details
 
 ***
 ## **Week 1**
