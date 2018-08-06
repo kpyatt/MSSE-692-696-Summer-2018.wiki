@@ -101,3 +101,10 @@ Week 4 -
 2) Problems : Unfortunately this week our team collaboration efforts hit a point of no return that caused one team member to leave the group. From this point on, Ben and I will return to our original team and our original project. I will still be focused on developing RESTful services while Ben develops the front end to consume those services. By going back to our original project we have the benefit of a database design that has already been finalized and tested.  
 
 3) Plans for next week: My plans for the next week are to move forward with my RESTful service implementation efforts. Although I am developing them locally for now, we are still planning to move them to our new Microsoft Azure cloud environment along with our database.
+
+Week 5 - 
+1) Progress: This week I began working with our new Microsoft Azure environment. I configured my development environment and laid the foundation for my RESTful services project.
+
+2) Problems : I am currently working out how to establish a database connection between my project and our remotely located database.  
+
+3) Plans for next week: My plans for the next week are to continue with my research into JDBC with Spring Boot.
