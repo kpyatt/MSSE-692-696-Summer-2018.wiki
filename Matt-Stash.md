@@ -103,4 +103,84 @@ My project for the practicum is **[Truckin' Delicious](https://github.com/MStash
 * Make additions to the API as needed
 
 ***
+## **Week 9**
+#### **_Progress_**
+* Completed the React components for:
+* * Navigation
+* * Header
+* * Footer
+* * Landing Page
+#### **_Problems_**
+* Time has been a bit of an issue between work, the practicum, and a separate project I have been building for my friend's business.
+#### **_Plans for next week_**
+* Finish front end components for sign in / sign up / register
+* Look into hosting solutions
+
+***
+## **Week 10**
+#### **_Progress_**
+* Completed the React components for:
+* * Sign In
+* * Sign Up
+* * Register
+* Settled on Firebase for application hosting. Firebase allows me to host my main application, and deployment is simple. For the database, I will be hosting it on mLab. 
+#### **_Problems_**
+* Time continues to be my enemy. 
+#### **_Plans for next week_**
+* Build out components for Eateries, Eatery, Reviews
+***
+## **Week 11**
+#### **_Progress_**
+* Completed the React components for:
+* * Eateries
+* * Eatery
+#### **_Problems_**
+* Time, time, time. Planning to see about switching the scope of my application.
+#### **_Plans for next week_**
+* Continue building out front end components
+***
+## **Week 12**
+#### **_Progress_**
+* After speaking with Dr Pyatt, I am changing my project focus from Truckin' to the application I have been building for my friend's business. As I have been building this application out simultaneously with Truckin', and using similar technology, it was a bit silly for me to split my time on both applications, when I could instead dedicate more of my time to one application and make it as good as possible.
+* The application is called Newman. It is an invoicing application for small businesses. Further details for the app can be found at the top of this wiki, along with the design document included in the repo. 
+#### **_Problems_**
+* Time is still an issue, and on top of everything else I have picked up a second job as a mentor for Bloc, a remote web development bootcamp. My work for that has not really started up yet, and luckily time for that should be limited until the end of the practicum. 
+#### **_Plans for next week_**
+* Secure deployment for Newman
+* Start planning and building out additional features
+***
+## **Week 13**
+#### **_Progress_**
+* Deployed the application to Firebase. Since I am using Firebase for authentication and data storage, this means the entire application is hosted on this service. 
+* I have to say, Google has really made the deployment process simple with Firebase. All together took me about 10 minutes to figure out and deploy everything.
+#### **_Problems_**
+* Much less this week since I am now working on a single application. I definitely was spreading myself too thin previously. 
+#### **_Plans for next week_**
+* Work on a markdown/text editor solution which text can be stored and retrieved in the stored format
+* Brainstorm invoice printing solution
+***
+## **Week 14**
+#### **_Progress_**
+
+#### **_Problems_**
+
+#### **_Plans for next week_**
+
+***
+## **Week 15**
+#### **_Progress_**
+
+#### **_Problems_**
+
+#### **_Plans for next week_**
+
+***
+## **Week 16**
+#### **_Progress_**
+
+#### **_Problems_**
+
+#### **_Plans for next week_**
+
+***
 ## [The Truckin' Delicious Repository](https://github.com/MStash/TruckinDelicious)
