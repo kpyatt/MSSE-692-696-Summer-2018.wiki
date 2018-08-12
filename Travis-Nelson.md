@@ -98,8 +98,40 @@ Plans for next week: Begin (and hopefully finish) moving ClientTrackerServer and
 
 Week 12 -
 
+Progress: This week was very successful. The database and the server were migrated to Amazon Web Services and are currently communicating with each other. In addition to that, the ClientTracker is able to connect to the ClientTrackerServer application. The project is now a cloud-based server with clients connecting remotely. Other than bugs and little improvements here and there, the core project functionality is now complete.
+
+Problems: Moving the database to Amazon Web Services was super easy and went flawlessly. I tested it with the server still on my local machine. Once that was working, I worked towards moving the server to an EC2 instance on Amazon Web Services. That was an ordeal. In hindsight, it was easy, but the issue was that I didn’t really know how to word my problems. I first tried to utilize Amazon’s Elastic Beanstalk services for the server, but that was not working. Once I gave up on that, I tried EC2. Figuring out how to launch the instance, install the correct version of Java, transferring over my server (jar and lib folder), and actually launching the server took some time. Now that those details have been ironed out, the EC2 seems very easy to manage.
+
+Plans for next week: I will continue to fine-tune the EC2 instance and begin creating some unit tests for the application.
+
+Week 13 -
+
+Progress: This week I created some unit tests for the ClientTracker application.
+
+Problems: The main issue was just figuring out how to make a basic test actually run in Netbeans. Once that was working, creating my tests were not too bad.
+
+Plans for next week: Update the ClientTrackerServer to utilize PreparedStatements.
+
+Week 14 -
+
+Progress: This week I updated ClientTrackerServer to utilize PreparedStatements to avoid SQL Injection attacks. I also fixed some newly discovered bugs.
+
+Problems: Converting to PreparedStatements was fairly easy, but there was some trial and error since the queries needed to formatted slightly differently. Another issue was that a bug was discovered, so determining if the bug was from previous code or newly changed code took some time. It turned out to be an existing issue that my testing had just uncovered.
+
+Plans for next week: Make and prepare for the final presentation of ClientTracker and ClientTrackerServer.
+
+Week 15 -
+
 Progress: 
 
 Problems: 
 
 Plans for next week: 
+
+Week 16 -
+
+Progress: 
+
+Problems: 
+
+Plans for next week: Celebrate the completion of my masters’ studies :D!!!
