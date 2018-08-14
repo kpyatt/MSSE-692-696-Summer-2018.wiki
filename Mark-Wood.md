@@ -148,20 +148,45 @@ development of the application and utilize AWS for the security and configuratio
 
 ## Week 12
 ### Progress
+* Finally able to display games using Angular components within the main application
+* Trying to use DummyComponent and nav links to resolve issue of reloading games
 ### Problems
+* Continue to have issues reloading game from navigation links (tried using routerLink and DummyComponent to route)
+* Issues with the second game and creating interaction with the shooter and images
 ### Plans for next week
+* Fix issues with reloading the game component
 <br/>[back to top](#welcome-to-mark-woods-page)
 
 ## Week 13
 ### Progress
+* Create a game Angular component that creates a Phaser.GAME configured with Scenes (Phaser3 uses Scenes not States)
+* Created Scene class for "preloader" to load images, sprites, music and display a "loading" progress bar
+* Created Scene class for "mainmenu" to display game choices for multiple game options (arcade or space shooter game)
 ### Problems
+* Issues navigating between scenes to display the game
+* Resizing issues for mobile devices
+* Player movement issues for mobile devices
 ### Plans for next week
+* Fix scene navigation issues
+* Fix player movement issues on mobile devices
+* Fix resizing issues on mobile devices
 <br/>[back to top](#welcome-to-mark-woods-page)
 
 ## Week 14
 ### Progress
+* Created Scene class "game" for the arcade sign game
+* Added separate route for games to separate them from the home components and also so logins are not required
+* Updated images, fonts and music for arcade game
+* Added buttons for Main menu game choices
+* Updated Scene classes for preloader, mainmenu and game to fix navigation issues
+* Added event listener for "deviceorientation" to support player movement on mobile devices
+* Added event listener for "resize" issues on mobile devices and smaller screens
 ### Problems
+* Continue to have some player movement issues on mobile devices
+* Resizing is still an issue on some devices
 ### Plans for next week
+* Try to resolve remaining player movement and resizing issues on mobile devices
+* Retrieve signs for the games via the existing service call to the GetSign AWS Lambda (retrieves signs from DynamoDB)
 <br/>[back to top](#welcome-to-mark-woods-page)
 
 ## Week 15
