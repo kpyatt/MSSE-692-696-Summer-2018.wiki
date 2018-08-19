@@ -6,7 +6,7 @@ I was born and raised here in Colorado. My recent work experience for the last 1
 
 For my practicum project I have teamed up with Ben Adams to develop an application that will aid in scheduling scorekeepers for adult recreational softball leagues.
 
-Practicum I - The link to my GitHub repository is https://github.com/Carrichka/Scheduler2
+The link to my GitHub repository is https://github.com/Carrichka/Scheduler2
 
 MSSE 692 Practicum I
 
@@ -108,3 +108,17 @@ Week 5 -
 2) Problems : I am currently working out how to establish a database connection between my project and our remotely located database.  
 
 3) Plans for next week: My plans for the next week are to continue with my research into JDBC with Spring Boot.
+
+Week 6 - 
+1) Progress: This week Ben and I came to the conclusion that attempting to re-work our original project was not going to be finished in time. Instead, we decided to return to that project and configure it to function in a cloud environment. We were able to successfully set it up on its own machine in the Microsoft Azure cloud and get it to use a remote MySQL database.
+
+2) Problems : There have been a few network related bugs to iron out of the new configuration that we didn't have to deal with when everything was on a local machine. One was an issue where the connection to the database was being closed after about a minute and couldn't be reestablished. I resolved this by manually changing the autoReconnect property of the JDBC connection pool to true so it would automatically reconnect to the database.  
+
+3) Plans for next week: My plans for the next week are to finish implementing our original project use cases and to work with Ben on the front end UI/UX.
+
+Week 7 - 
+1) Progress: This week I implemented our last use case to remove an event from the database. I also got started on creating JUnit test cases.
+
+2) Problems : This week I learned how to use radio buttons in a dynamically created table. I'm using radio buttons to select the event I wish to delete and send that information back to my deletion service. This was problematic for me because I had trouble retrieving information from any row other than the first one. Through research, I learned how to uniquely identify the information I needed from the row to send to my deletion service.  
+
+3) Plans for next week: My plans for the next week are to finish up my JUnit test cases and our application documentation.
