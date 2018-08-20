@@ -37,6 +37,35 @@ Still working on contact us page for the website, I want it to go to the dummy e
 3) Plans for next week
 I want to complete the contact us page 
 
-Week 5 - 
+Week 6 - 
 1) Progress
-Still working on contact us page, hope to get it done soon  
+2) Problems  
+Week 7 - 
+1) Progress
+2) Problems  
+Week 8 - 
+1) Progress
+2) Problems  
+Week 9 - 
+1) Progress
+2) Problems  
+Week 10 - 
+1) Progress
+2) Problems  
+Week 12 - 
+1) Progress
+2) Problems  
+Week 13 - 
+1) Progress
+2) Problems  
+Week 14 - 
+1) Progress
+2) Problems  
+Week 15 - 
+1) Progress
+2) Problems  
+Week 16 - 
+1) Progress
+2) Problems  
+
+
