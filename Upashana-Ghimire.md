@@ -37,27 +37,52 @@ Still working on contact us page for the website, I want it to go to the dummy e
 3) Plans for next week
 I want to complete the contact us page 
 
+Week 5 - 
+1) Progress
+Done with Smtp Issues completion of contact us page 
+2) Problems  
+
 Week 6 - 
 1) Progress
+Completion of Student portal , and is function. 
+Student can log in and make a schedule for themselves
 2) Problems  
+Debugging design issues. like error messages displayed during login is not shown properly
+
 Week 7 - 
 1) Progress
+Completion of student page 
 2) Problems  
+Errors on the professor home page
+
+Practicum || 
+
 Week 8 - 
 1) Progress
+Working on the staff page so that admin can review the schedule sent by the student for consulting 
 2) Problems  
+Unable to see all the course listing by professor 
+
 Week 9 - 
 1) Progress
+All the listing are updated on the table professor can see it and edit the changes. 
 2) Problems  
-Week 10 - 
-1) Progress
-2) Problems  
+All the edited listings are not saved correctly on the database , working on the correct format storage 
+Also Student- other user is not able to see the updates on their end 
+
 Week 12 - 
 1) Progress
+All the listings appear, on both user ends, both can edit and update. But there are still few times the edit is not properly executed. 
+Student can make the schedule and consular can suggest changes based on it 
 2) Problems  
+Few minor issues faced by users while editing their coursework
+
 Week 13 - 
 1) Progress
+Testing for the data and trying to correct the edits issues 
 2) Problems  
+Still stuck on edit issues 
+
 Week 14 - 
 1) Progress
 2) Problems  
