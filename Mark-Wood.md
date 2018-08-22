@@ -4,6 +4,8 @@ For my practicum project, I plan on building an application to learn Korean Sign
 will be used to host the application in Amazon Web Services. This will allow me to focus more on the
 development of the application and utilize AWS for the security and configuration of the resources.
 
+**Signing Fun Application** - http://cognitosample-deaflabs.s3-website-us-east-1.amazonaws.com
+
 # MSSE 692 - Practicum I
 [Week 1](#week-1) &ensp;[Week 3](#week-3) &ensp;[Week 5](#week-5) &ensp;[Week 7](#week-7)<br/>
 [Week 2](#week-2) &ensp;[Week 4](#week-4) &ensp;[Week 6](#week-6) &ensp;[Week 8](#week-8)
@@ -191,8 +193,16 @@ development of the application and utilize AWS for the security and configuratio
 
 ## Week 15
 ### Progress
+* Updated deviceorientation method to handle player better player movement
+* Added check for mobile device (if mobile, use deviceorientation, if not, use cursor keys for player movement)
+* Added check to pause the game if mobile device is in portrait mode since the games fit better in landscape mode (this may be removed once resizing issues are resolved)
 ### Problems
+* Some player movement issues still remain on mobile devices
+* Resizing is still an issue on some devices
 ### Plans for next week
+* Resolve remaining player movement and resizing issues on mobile devices
+* Retrieve signs for the games via the existing service call to the GetSign AWS Lambda (retrieves signs from DynamoDB)
+* Implement Sign Defender game
 <br/>[back to top](#welcome-to-mark-woods-page)
 
 ## Week 16
