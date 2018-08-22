@@ -122,16 +122,16 @@ Plans for next week: Make and prepare for the final presentation of ClientTracke
 
 Week 15 -
 
-Progress: 
+Progress: Worked on the final presentation for ClientTracker. I also presented this week, so that was exciting.
 
-Problems: 
+Problems: No major issues were encountered. The main hurdle would just be doing my best to make a solid presentation that fit within the short presentation window.
 
-Plans for next week: 
+Plans for next week: Update comments and make any necessary last minute changes to code.
 
 Week 16 -
 
-Progress: 
+Progress: I updated the comments in my code to provide a better understanding of what the classes aim to accomplish.
 
-Problems: 
+Problems: Ensuring the comments were short, yet effectively descriptive took some time. It was an effort worth undertaking though.
 
 Plans for next week: Celebrate the completion of my masters’ studies :D!!!
