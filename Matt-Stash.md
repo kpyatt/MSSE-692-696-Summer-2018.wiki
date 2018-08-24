@@ -5,7 +5,7 @@ Hey everyone, I'm Matt Stash. I'm based out of Shelton, Connecticut, which is in
 
 Well, I've run into a bit of an issue with time between the practicum, two new jobs, and a separate project I have been working on for a friend's business. After speaking with Dr Pyatt, I have switched the scope of my project from Truckin' over to this other project I have been working on. I'd rather have full time to work on a single project, rather than splitting my time between two and having questionable quality going into both. Since I have been building this other application out with the technologies I have learned through the time in this class, it made sense to move my full attention over to this other application. 
 
-The application is called Newman, and it is an invoicing application for small businesses. Users are able to sign up and add clients to their account, tracking individual work completed for each client and viewing total amounts due. The application is built with React on the front end, and utilizes Firebase as the back end for authentication and data management. Data will be stored in the Firestore NoSQL database. Short term goals for deployment include:
+The application is called **[Newman](https://github.com/MStash/newman)**, and it is an invoicing application for small businesses. Users are able to sign up and add clients to their account, tracking individual work completed for each client and viewing total amounts due. The application is built with React on the front end, and utilizes Firebase as the back end for authentication and data management. Data will be stored in the Firestore NoSQL database. Short term goals for deployment include:
 * Authentication
 * View Clients
 * View Client Details
@@ -183,26 +183,28 @@ Post deployment there are other required pieces that need to be put into the app
 ***
 ## **Week 14**
 #### **_Progress_**
-
+* Completed idea for job details
 #### **_Problems_**
-
+* Figuring out a good way to store and retrieve data from a textarea while keeping its visual formatting (line breaks specifically)
 #### **_Plans for next week_**
-
+* Figure out the above issue
 ***
 ## **Week 15**
 #### **_Progress_**
-
+* Made some data changes in order to support job details
 #### **_Problems_**
-
+* No issues
 #### **_Plans for next week_**
-
+* Finish documentation
 ***
 ## **Week 16**
 #### **_Progress_**
-
+* Finished up last few features to consider v1 ready.
+* Completed project presentation & design document
 #### **_Problems_**
-
+* No issues
 #### **_Plans for next week_**
-
+* Get started on the first of my last two classes!
 ***
-## [The Truckin' Delicious Repository](https://github.com/MStash/TruckinDelicious)
+~~## [The Truckin' Delicious Repository](https://github.com/MStash/TruckinDelicious)~~
+## **[The Newman Repository](https://github.com/MStash/newman)**
