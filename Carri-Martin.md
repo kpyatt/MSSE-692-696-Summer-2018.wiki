@@ -122,3 +122,10 @@ Week 7 -
 2) Problems : This week I learned how to use radio buttons in a dynamically created table. I'm using radio buttons to select the event I wish to delete and send that information back to my deletion service. This was problematic for me because I had trouble retrieving information from any row other than the first one. Through research, I learned how to uniquely identify the information I needed from the row to send to my deletion service.  
 
 3) Plans for next week: My plans for the next week are to finish up my JUnit test cases and our application documentation.
+
+Week 8 - 
+1) Progress: This week Ben and I presented our project, highlighting our accomplishments and challenges during the course of our time in this class. Afterward, I wrapped up the documentation we wished to include for our final project submission including a complete test plan.
+
+2) Problems : I encountered no problems with week creating JUnit and Selenium tests for our test plan.  
+
+3) Plans for next week: Start searching for a job.
