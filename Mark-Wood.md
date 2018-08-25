@@ -4,7 +4,8 @@ For my practicum project, I plan on building an application to learn Korean Sign
 will be used to host the application in Amazon Web Services. This will allow me to focus more on the
 development of the application and utilize AWS for the security and configuration of the resources.
 
-**Signing Fun Application** - http://cognitosample-deaflabs.s3-website-us-east-1.amazonaws.com
+**Signing Fun Application** - http://cognitosample-deaflabs.s3-website-us-east-1.amazonaws.com<br/><br/>
+[Annotated Bibliography - MSSE 692 and MSSE 696](#annotated-bibliography---msse-692-and-msse-696)
 
 # MSSE 692 - Practicum I
 [Week 1](#week-1) &ensp;[Week 3](#week-3) &ensp;[Week 5](#week-5) &ensp;[Week 7](#week-7)<br/>
@@ -207,6 +208,60 @@ development of the application and utilize AWS for the security and configuratio
 
 ## Week 16
 ### Progress
-### Problems
-### Plans for next week
+* Updated game component resize method to use window and game height to width ratio to handle resizing issues
+* Started implementation of the Sign Defender game
+* Started retrieval of signs via service calls to the AWS Lambda microservice GetSign
+### Future Progress
+* Continue development to fix any issues with resizing and mobile devices
+* Continue development to add the Sign Defender game
+* Continue extending the game by adding more sign language support like American Sign Language
+* Continue extending the game by improving game play
+* Continue the development of a progressive app which will allow sign learning and game play to run offline by using local storage
+<br/>[back to top](#welcome-to-mark-woods-page)
+
+## Annotated Bibliography - MSSE 692 and MSSE 696
+### Amazon Web Services. 
+Amazon. (n.d.). What is Amazon cognito? Retrieved from https://docs.aws.amazon.com/cognito/latest/developerguide/what-is-amazon-cognito.html 
+This article discusses what Amazon Cognito is and how it’s used for authentication, authorization, and user management for web and mobile apps. It also discusses the main components of Amazon Cognito which are user pools and identity pools. This is a great starting article to learn about Amazon Cognito and to setup user access to your site as well as granting users or apps access to other AWS services. It also has links to many other articles to get more in-depth detail of all the aspects of Amazon Cognito. 
+
+Amazon. (n.d.). What is AWS Cloud9? Retrieved from https://docs.aws.amazon.com/cloud9/latest/user-guide/welcome.html 
+This article discusses what the AWS Cloud9 IDE service is and how to use it. It covers how to code, build, run, test, debug, and release software in the cloud. This is a must read for developers wishing to develop code in a browser environment with easy setup, easy access to your code, and easy testing and access to AWS services for your code. It is also great if you want a private repository instead of using GitHub; however, there is a fee associated with this if you have multiple users. 
+
+Amazon. (2015). What is AWS CodePipeline? Retrieved from https://docs.aws.amazon.com/codepipeline/latest/userguide/welcome.html 
+This article discusses what AWS CodePipeline is and how to integrate it with your code. It covers the continuous delivery service and how you can use it to model, visualize, and automate the steps required to release software. It is a great read for any developer wishing to provide continuous delivery of their software after building and testing their code. 
+
+Amazon. (n.d.). Installing the AWS command line interface. Retrieved from https://docs.aws.amazon.com/cli/latest/userguide/installing.html 
+This article discusses the installation of the AWS CLI on Linux, Windows, and macOS using the pip python package manager. It also covers standalone installers using bundled installers. This is a great article for anyone wishing to build code on their own machine. If using Cloud9, the AWS SDK should already be installed. 
+
+Amazon. (n.d.). What is AWS Lambda? Retrieved from https://docs.aws.amazon.com/lambda/latest/dg/welcome.html 
+This article discusses the serverless architecture AWS Lambda and how to run services without provisioning or managing servers. It explains the benefits of lambdas and why you should use them as well as the supported languages. This is a great article for developers wishing to implement microservices and allow Amazon to handle provisioning, scaling and security issues. 
+
+Amazon. (2014). Setting up for amazon RDS. Retrieved from https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_SettingUp.html 
+This article discusses how to set up Amazon Relational Database Service (Amazon RDS). It covers signing up for AWS, creating an IAM User, determining requirements, and providing access to your DB instance within your VPC by creating a security group. This is a great article for anyone trying to setup RDS. 
+
+Amazon. (2014). Creating a PostgreSQL db instance and connecting to a database on a PostgreSQL db instance. Retrieved from https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_GettingStarted.CreatingConnecting.PostgreSQL.html 
+This article covers creating a PostgreSQL database (DB) instance within Amazon, running the DB instance class, and automated backups. It also covers connecting to the DB instance using pgadmin and deleting the DB instance. This is a great read for anyone wishing to setup a PostgreSQL relational database (RDS). 
+
+### Phaser.io Games Using Phaser 3 
+Davey, R. (2018). Getting started with phaser 3. Retrieved from http://phaser.io/tutorials/getting-started-phaser3 
+This article discusses the requirements for developing games using HTML5 and JavaScript. It comprises multiple articles discussing setup steps including understanding why a web server is necessary to serve the games over the HTTP protocol for security reasons, code editors, an example and more resources. This is a great resource for beginners of Phaser.io and HTML5 games using either WebGL or Canvas to draw the games. 
+
+Davey, R. (2018). Making your first phaser 3 game. Retrieved from http://phaser.io/tutorials/making-your-first-phaser-3-game 
+This article walks you through building your first Phaser 3 game. It covers loading assets, world building, platforms, player, physics, keyboard, collision, scoring and gravity. This is an awesome set of articles to build your first game and understand the Phaser HTML5 framework! Once you have this knowledge, you will feel more comfortable tweaking the game and making it your own. 
+
+Davey, R. (2018). Phaser 3 API documentation. Retrieved from https://photonstorm.github.io/phaser3-docs/index.html 
+This is currently a GitHub repository, but it is the documentation for the Phaser 3 API. Currently, only the Phaser 2 API documentation is hosted on the phaser.io site; thus, this repository is needed if building newer games using Phaser 3 which was released in 2018 and not Phaser 2. Great documentation to understand the new API since Phaser 2 and Phaser 3 are very different when getting into the nuts and bolts of loading assets, platforms, interaction, etc. 
+
+Phaser. (2018). Phaser 3 examples. Retrieved from http://labs.phaser.io/ 
+This is a great website to peruse running Phaser 3 examples online. Numerous examples are included which include actions, animations, audio, textures, and many more. Even better, you can edit the code for each game you’re browsing using their online sandbox! Tremendous resource of Phaser 3 games and the sandbox is an excellent way to quickly play and test code. 
+
+Phaser. (2018). Community phaser tutorials. Retrieved from http://phaser.io/learn/community-tutorials 
+Phaser’s community site hosting tutorials on how to design and run Phaser games. The community tutorial site, unlike the official site, has more Phaser 3 tutorials as well as newer ones. It covers a variety of games including modular games, tilemaps, intergration of Facebook Instant Games API, converting Flash games to Phaser, and many more. 
+
+Phaser. (2018). Official phaser tutorials. Retrieved from http://phaser.io/learn/official-tutorials 
+Phaser’s official site hosting tutorials on how to design and run Phaser games. Currently, it is a lot of Phaser 2 tutorials, but it still helps to learn the framework and make small tweaks to the code if running under Phaser 3. It covers a variety of games including game analytics, advanced rendering, motion paths, shoot-em up games, and many more. 
+
+Photonstorm. (2018). Phaser 3 GitHub repository of examples. Retrieved from https://github.com/photonstorm/phaser3-examples 
+This is a great GitHub repository of Phaser 3 games. The code can be downloaded and individual games can be run to learn how each game works. It also explains that you need a web server to run the examples and shows how to setup a Node.js server. It is a must download and code read if you want to understand and see how different games like arcade or space games work. 
+
 <br/>[back to top](#welcome-to-mark-woods-page)
