@@ -1,3 +1,5 @@
+## **[The Newman Project Repository](https://github.com/MStash/newman)**
+
 # Welcome!
 Hey everyone, I'm Matt Stash. I'm based out of Shelton, Connecticut, which is in the south-western area of the state (close to New Haven, the home of the best pizza on Earth. No, NYC pizza is not better. Neither is Chicago. _Trust me_. Also the birthplace of the Hamburger. People dump on Connecticut all the time for how terrible the state is run and how expensive it is to live here (all true!), however there is no denying that as a foodie this is an excellent place to live!). I'm a Software Engineer working mostly on front end development. I'm in the process of leaving my current job as a developer for an equity compensation management company in the area, and starting as a Front End Software Engineer at the Subway World Headquarters in Milford, Connecticut in a few weeks. It's going to be a very interesting transition. I'm going from working on applications that dozens to hundreds of people use daily, to working on applications that get thousands of page hits a second. I'm excited to start thinking about the challenge of developing not just to make it work, but to make it work with _so_ many users daily.
 
@@ -207,4 +209,4 @@ Post deployment there are other required pieces that need to be put into the app
 * Get started on the first of my last two classes!
 ***
 ~~## [The Truckin' Delicious Repository](https://github.com/MStash/TruckinDelicious)~~
-## **[The Newman Repository](https://github.com/MStash/newman)**
+## **[The Newman Project Repository](https://github.com/MStash/newman)**
