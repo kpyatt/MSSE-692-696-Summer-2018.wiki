@@ -16,6 +16,10 @@ GitHub repository:
 Annotated Bibliography
 [mightyMetronome AB .rdf format](https://drive.google.com/open?id=19qGKodyk8lptB_3UGyVDzFHzqIkQgAYa)
 
+Second Semester AB
+
+[MightyMetronomeSem2 annotated Bibliography](https://drive.google.com/open?id=1jLOhCBgupSwjxWzZhMVEHu6DyMPxL8bz)
+
 **The 3 P's**
 ## Week 1
 ### Progress- Installed LAMP on pc, started lab notebook, purchased mightymetronome.com domain
