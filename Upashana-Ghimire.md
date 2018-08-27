@@ -85,10 +85,17 @@ Still stuck on edit issues
 
 Week 14 - 
 1) Progress
+Done with edit issues, working on presentation
 2) Problems  
+no problem 
+
 Week 15 - 
 1) Progress
+done with presentation 
+working on demo for the presentation
 2) Problems  
+issues with uploading files on web
+
 Week 16 - 
 1) Progress
 2) Problems  
