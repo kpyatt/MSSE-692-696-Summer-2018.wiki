@@ -134,4 +134,4 @@ Progress: I updated the comments in my code to provide a better understanding of
 
 Problems: Ensuring the comments were short, yet effectively descriptive took some time. It was an effort worth undertaking though.
 
-Plans for next week: Celebrate the completion of my masters’ studies :D!!!
+Plans for next week: Celebrate the completion of my master's degree studies :D!!!
