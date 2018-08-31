@@ -77,15 +77,22 @@ My project link:
     <ul>
         <li>
             <h3>Problems</h3>
-            <p></p>
+            <p>I have been researching API’s for our project.  It’s called TrendSpot.  The goal is to bring together research API’s and analaysis API’s to allow an online retailer to flush out trends in online consumerism.
+
+The problem is that most of the API’s are either private, for partners, or are extremely expensive.  It appears data is not considered an open and accessible common good.  Data As A Service has a steep price tag.</p>
         </li>
         <li>
             <h3>Progress</h3>
-            <p></p>
+            <p>The API’s we have decided to include in the first iteration of TrendSpot are:
+
+WalmartOpenAPI – Here we can find products that are currently trending on Walmart.com
+GoogleTrends – This is a pseudo API but it’s a good historical trend spotter because they have data going back to 2004 based on Google search keyword popularity.</p>
         </li>
         <li>
             <h3>Plans</h3>
-            <p></p>
+            <p>This week Team Cobra met again.  We detailed which calls to Walmart’s API we will be implementing and discussed the data objects to store in the database.  I’m getting a bad feeling here.  Ben seems to be taking the waterfall approach to this project, and we don’t have the time to commit to that, besides it’s outdated and risky.
+
+I suggested we take a black box approach, each of us is a block box, and we simply specify the inputs and outputs we will accept and output.  We will see, but this doesn’t seem to be headed in an Agile direction.</p>
         </li>
     </ul>
 </div>
@@ -94,15 +101,22 @@ My project link:
     <ul>
         <li>
             <h3>Problems</h3>
-            <p></p>
+            <p>The eBay Development Team has begun implementing new API’s for integration with image searching, AI, and Machine Learning.  In the process they have broken several components of the current API offerings.  Namely, the Merchandising API, which constitutes a significant portion of the calls my application makes to eBay.
+
+There are other API’s with the functionality I’m looking for, however, this will require a complete rewrite of my Authentication flow as the alternate API’s use O’Auth 2.0 and the Merchandising API used what eBay termed Auth n’ Auth.
+</p>
         </li>
         <li>
             <h3>Progress</h3>
-            <p></p>
+            <p>I talked with Ben Adams and Carri about collaborating on a project together.  It appears that we would form a complementary team; my area of focus being full-stack leaning towards front-end, Carri is Java focused, and Ben can develop the database.
+
+I feel Ben’s eagerness to collaborate is a thinly veiled last ditch effort to get through the Software Engineering Practicum.  He states repeatedly that he is a database guy which leaves me wondering why he is in the Software Engineering Practicum.  
+
+I am also hesitant about taking on a team project for a 2-month sprint.  The only feasible, reasonable approach will be to approach the project with an Agile perspective.  Rather than create full UML documentation and spec out every component, class, object and variable, I would like to see us implement the project feature-by-feature.  Then, at Week 7, we can complete whatever feature we’re currently on and focus on testing and deployment.</p>
         </li>
         <li>
             <h3>Plans</h3>
-            <p></p>
+            <p>I am spending this week in intensive brainstorming idea incubation.  I feel any useful application developed around eBay will have far too wide a scope.  I would still like to come up with a small application that can somehow benefit the online retailing person.</p>
         </li>
     </ul>
 </div>
