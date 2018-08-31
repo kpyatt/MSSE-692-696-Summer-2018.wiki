@@ -1,5 +1,9 @@
-My project link:
+My project links:
+<br><h3>692 8Wk1 Project</h3>
 <a href="https://github.com/agile4java/MSSE692_software_practicum">My eBay Project</a>
+<br><h3>692 8Wk1 Project</h3>
+<a href="https://github.com/agile4java/MSSE692_software_practicum">My eBay Project</a>
+
 <hr> My Annotated Bibliography:
 <a href="https://agile4java.github.io/MSSE692_ANNOTATED_BIBLIOGRAPHY/">CONWAY_C_ANNOT_BIBLIO</a>
 <hr>
