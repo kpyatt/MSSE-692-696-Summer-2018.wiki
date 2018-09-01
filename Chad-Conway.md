@@ -64,15 +64,24 @@ My project links:
     <ul>
         <li>
             <h3>Problems</h3>
-            <p></p>
+            <p>This week the ‘worst-case’ scenario played out.  As Ben’s contribution to TrendSpot codebase will be the least of Team Cobra, he offered to create documentation.  This documentation, and the mentality that everything must be specified prior to implementation, has become a complete bottleneck.
+
+Being responsible for the front-end, I offered to create the wireframes.  No sooner had I posted them then Ben started sending messages that he ‘can’t understand what he’s looking at’, and that he ‘will just do the wireframes himself.’  
+
+If I could get Ben to narrow his scope of interest to the database we could make progress.  But he’s insisting on being overly involved in areas that don’t concern him.  He clearly hasn’t spent time studying UX or UI design and is proposing a MS-DOS-like user interface.
+
+I explained that my takeaway from this practicum needs to demonstrate my understanding and ability to design and implement User-Experience-centric design patterns in the front-end.    
+</p>
         </li>
         <li>
             <h3>Progress</h3>
-            <p></p>
+            <p>I have the API calls to Walmart’s Open API, eBay’s Most Watched API, and Google Trends completed in the backend.  I have the Angular front-end UI complete, using widgets from Prime Faces.  Next, I will implement the frontend services that call the backend API calls.</p>
         </li>
         <li>
             <h3>Plans</h3>
-            <p></p>
+            <p>Thursday night Ben called an impromptu meeting.  It was my mom’s birthday and we were having a family celebration so I wasn’t able to attend on short notice.  Afterwards, Ben sent me messages saying ‘he is concerned about my level of commitment to the project.’  And that ‘I need to commit meeting with the group.’  
+
+At this point I’ve decided to complete this project solo.  Our group has been bogged down in design and documentation for weeks.  This has been a valuable lesson in how the Waterfall Method causes stalled projects and little results.</p>
         </li>
     </ul>
 </div>
