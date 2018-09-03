@@ -47,15 +47,15 @@ My project links:
     <ul>
         <li>
             <h3>Problems</h3>
-            <p></p>
+            <p>Refactored front-end code to use mongoDB rather than the mySQL database Ben had proposed.  Mongo provides more flexibility going forward, especially considering there may be additional API’s added in the future with an as yet to be determined data object structure.</p>
         </li>
         <li>
             <h3>Progress</h3>
-            <p></p>
+            <p>Integrated with PrimeFacesNG components into the Angular frontend.  Stubbed out the http-proxy structure for node.  Refactored the API’s addresses to the environments folder to facilitate reconfiguring once deployed.</p>
         </li>
         <li>
             <h3>Plans</h3>
-            <p></p>
+            <p>Researching and experimenting with different cloud platform hosting options.  Have registered with Google Cloud Platform, Nodester, Heroku, and Amazon Web Services.</p>
         </li>
     </ul>
 </div>
