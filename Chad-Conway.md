@@ -30,15 +30,17 @@ My project links:
     <ul>
         <li>
             <h3>Problems</h3>
-            <p></p>
+            <p>
+Tried to go with Google Cloud Platform.  However, their idea of a node.js application is something they call functions...serverless.  This would take a complete refactoring of the application.
+</p>
         </li>
         <li>
             <h3>Progress</h3>
-            <p></p>
+            <p>Made my first deployment to Heroku of Siteline.  After some additional refactoring I’m able to display the home page.  However, any calls to the server backend cause  Firefox error of ‘Blocked Active Content Request”.  Appears that Heroku hosts my website in https, but I don’t have my server or frontend using SSL.  </p>
         </li>
         <li>
             <h3>Plans</h3>
-            <p></p>
+            <p>Researching different methods of implementing SSL.  I’ve used the built in Angular self-signed certificates and they are junk.  I’m planning to use Let’s Encrypt to get a CA verified Certificate.  Going to try the ACME client first.  If I can’t get that working there’s an npm package called greenlock-express that uses Let’s Encrypt and has a supposedly easy to implement API for express apps.</p>
         </li>
     </ul>
 </div>
